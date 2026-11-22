@@ -1,0 +1,383 @@
+question_id,question,style,prompt,text,prompt_tokens,new_tokens,seconds,truncated
+Q1 Overfitting,"What is overfitting in machine learning, and how can it be detected and reduced?",Zero-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is overfitting in machine learning, and how can it be detected and reduced?
+","Overfitting is a common problem in machine learning where a model learns too much from the training data and performs well on the training data but poorly on unseen data. This occurs when a model becomes overly complex and starts to fit the noise or random fluctuations in the training data instead of the underlying pattern. As a result, the model may not generalize well to new data and may perform poorly on real-world problems.
+
+To detect overfitting, you can use techniques such as cross-validation, which involves splitting the data into multiple subsets and training the model on different combinations of these subsets. If the model performs consistently well on all subsets, it may be overfitting. Another approach is to look at the performance metrics such as accuracy, precision, recall, and F1 score on the validation set. If the model performs significantly better on the validation set than on the training set, it may be overfitting.
+
+To reduce overfitting, you can try several strategies such as regularization, which adds a penalty term to the loss function to discourage large weights in the model. You can also use simpler models with fewer parameters, feature selection, or dimensionality reduction techniques to reduce the complexity of the model. Additionally, you can use early stopping to stop training the model before it starts to overfit by monitoring the validation loss or accuracy and stopping training when it starts to increase.",63,275,16.8,False
+Q1 Overfitting,"What is overfitting in machine learning, and how can it be detected and reduced?",Few-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is gradient descent?
+
+[ASSISTANT]
+Gradient descent is an optimization method that finds model parameters by repeatedly moving them in the direction that most reduces the loss. At each step it computes the gradient (the slope of the loss with respect to every parameter) and subtracts a small multiple of it, set by the learning rate.
+
+Example: fitting a line to house prices, the algorithm starts with a random slope and intercept, measures the squared error, and nudges both values downhill until the error stops shrinking.
+
+Pitfall: a learning rate that is too large makes the loss bounce or diverge; one that is too small makes training painfully slow.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is k-fold cross-validation?
+
+[ASSISTANT]
+K-fold cross-validation estimates how well a model will perform on unseen data. The dataset is split into k equal folds; the model is trained k times, each time holding out a different fold for evaluation, and the k scores are averaged.
+
+Example: with 5-fold cross-validation on 1,000 emails, each model trains on 800 emails and is scored on the remaining 200, and the final accuracy is the mean of the five scores.
+
+Pitfall: preprocessing such as scaling must be fit inside each training fold; fitting it on all the data first leaks information and makes the estimate too optimistic.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is overfitting in machine learning, and how can it be detected and reduced?
+","Overfitting occurs when a model learns the noise in the training data instead of the underlying pattern. This results in poor generalization to new, unseen data. Overfitting can be detected using techniques like cross-validation, where the model is evaluated on multiple subsets of the data. It can also be reduced by increasing the complexity of the model, adding regularization, or reducing the size of the training set.
+
+Example: A model that predicts stock prices perfectly on the training data but performs poorly on real-world data is overfitting. To reduce overfitting, you could add more features, use a simpler model, or increase the amount of data available for training.",398,134,8.3,False
+Q1 Overfitting,"What is overfitting in machine learning, and how can it be detected and reduced?",Structured/role,"[SYSTEM]
+You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
+
+[USER]
+Explain: What is overfitting in machine learning, and how can it be detected and reduced?
+
+Respond in Markdown using exactly these five labelled sections:
+**Definition:** 1-2 sentences.
+**How it works:** 2-4 sentences.
+**Concrete example:** one short, specific scenario.
+**Common pitfall:** 1-2 sentences.
+**Key takeaway:** one sentence.
+
+Keep the whole answer under 200 words. If you are unsure of a fact, say so instead of guessing.
+","**Definition:** Overfitting occurs when a machine learning model learns the training data too well, capturing noise and outliers along with underlying patterns. This results in poor generalization to new, unseen data.
+
+**How it works:** The model becomes overly complex, fitting the training data perfectly but failing to generalize because it has memorized the noise rather than learning the essential features. This leads to high bias and low variance, making the model perform poorly on both training and test data.
+
+**Concrete example:** Imagine you're trying to predict house prices based on square footage. A model that overfits might learn not just the relationship between square footage and price but also the random fluctuations in sales prices due to unusual events like a celebrity moving into the neighborhood. This makes the model useless for predicting actual house prices.
+
+**Common pitfall:** Overfitting often happens when there's not enough data or when the model is too complex relative to the amount of data available. It's also common when the model is trained for too long without regularization techniques.
+
+**Key takeaway:** To detect overfitting, look for models that perform exceptionally well on the training data but poorly on validation or test sets. Techniques to reduce overfitting include increasing the amount of training data, using regularization methods, and employing cross-validation.",174,259,14.9,False
+Q2 Embeddings,"What are embeddings, and why are they useful for representing text?",Zero-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What are embeddings, and why are they useful for representing text?
+","Embeddings are a type of representation that converts input data into vectors or numerical values. In the context of machine learning, embeddings are commonly used to represent text data.
+Text data can be represented as a sequence of words, where each word is associated with a unique index. However, this approach can be inefficient because it requires storing and indexing a large number of words, which can be computationally expensive and memory-intensive.
+Embeddings address this issue by mapping each word to a high-dimensional vector space, where similar words are mapped to nearby points in the vector space. This allows for more efficient representation and processing of text data.
+For example, consider the words ""cat"" and ""dog"". If we use an embedding model, these two words may be mapped to vectors that are close to each other in the vector space. This means that if we want to find all the words that are similar to ""cat"", we can simply look at the neighboring points in the vector space and retrieve the corresponding words.
+Embeddings are useful for representing text because they allow for more efficient processing and analysis of text data. They can also capture semantic relationships between words, which can be important for tasks such as sentiment analysis, topic modeling, and language translation. Additionally, embeddings can be easily integrated into existing machine learning models, making them a popular choice for many natural language processing tasks.",58,272,15.2,False
+Q2 Embeddings,"What are embeddings, and why are they useful for representing text?",Few-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is gradient descent?
+
+[ASSISTANT]
+Gradient descent is an optimization method that finds model parameters by repeatedly moving them in the direction that most reduces the loss. At each step it computes the gradient (the slope of the loss with respect to every parameter) and subtracts a small multiple of it, set by the learning rate.
+
+Example: fitting a line to house prices, the algorithm starts with a random slope and intercept, measures the squared error, and nudges both values downhill until the error stops shrinking.
+
+Pitfall: a learning rate that is too large makes the loss bounce or diverge; one that is too small makes training painfully slow.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is k-fold cross-validation?
+
+[ASSISTANT]
+K-fold cross-validation estimates how well a model will perform on unseen data. The dataset is split into k equal folds; the model is trained k times, each time holding out a different fold for evaluation, and the k scores are averaged.
+
+Example: with 5-fold cross-validation on 1,000 emails, each model trains on 800 emails and is scored on the remaining 200, and the final accuracy is the mean of the five scores.
+
+Pitfall: preprocessing such as scaling must be fit inside each training fold; fitting it on all the data first leaks information and makes the estimate too optimistic.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What are embeddings, and why are they useful for representing text?
+","Embeddings are numerical representations of words or other entities in a vector space. They capture semantic relationships between words and can be used to represent text in a way that captures its meaning.
+
+For example, the word ""cat"" might be represented by a vector with high values at positions corresponding to ""feline,"" ""mammal,"" and ""animal,"" and low values at positions corresponding to ""dog,"" ""bird,"" and ""fish."" This allows the model to learn meaningful relationships between words and use them to predict the next word in a sentence.
+
+Embeddings are useful for representing text because they allow the model to learn complex relationships between words and other entities, which can improve the performance of downstream tasks such as language modeling, text classification, and sentiment analysis. They also make it easier to compare and rank documents based on their content.",393,167,9.9,False
+Q2 Embeddings,"What are embeddings, and why are they useful for representing text?",Structured/role,"[SYSTEM]
+You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
+
+[USER]
+Explain: What are embeddings, and why are they useful for representing text?
+
+Respond in Markdown using exactly these five labelled sections:
+**Definition:** 1-2 sentences.
+**How it works:** 2-4 sentences.
+**Concrete example:** one short, specific scenario.
+**Common pitfall:** 1-2 sentences.
+**Key takeaway:** one sentence.
+
+Keep the whole answer under 200 words. If you are unsure of a fact, say so instead of guessing.
+","**Definition:** Embeddings are numerical representations of words or phrases that capture their semantic meaning. They are created by mapping each word or phrase to a vector in a high-dimensional space.
+
+**How it works:** Text data is often represented as sequences of words. To convert this into a numerical format suitable for machine learning models, we use techniques like Word2Vec, GloVe, or BERT. These methods learn the relationships between words by analyzing large amounts of text data. The resulting vectors, called embeddings, capture the context and meaning of each word, allowing the model to understand the relationships between them.
+
+**Concrete example:** Consider the word ""cat."" In an embedding, ""cat"" might be represented as [0.5, -0.3, 0.2, 0.1, -0.4]. This vector encodes the meaning of ""cat"" based on its position in a vocabulary and its usage patterns in the dataset used to train the embeddings.
+
+**Common pitfall:** One common pitfall is overfitting, where the model learns too much from the training data and performs poorly on unseen data. To avoid this, it's important to use techniques like regularization, cross-validation, and ensure that the embeddings are learned from a diverse and representative corpus.
+
+**Key takeaway:** Embeddings are crucial for capturing the semantic meaning of words and phrases in text data, enabling more accurate and meaningful representations for tasks such as sentiment analysis, topic modeling, and information retrieval.",169,299,16.6,False
+Q3 Transformers,How does the self-attention mechanism in a transformer work?,Zero-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: How does the self-attention mechanism in a transformer work?
+","The self-attention mechanism in a transformer is a key component of the transformer architecture, which is widely used for natural language processing tasks such as translation and text summarization. The self-attention mechanism allows the model to focus on different parts of the input sequence when making predictions, rather than treating all parts of the input equally.
+In the self-attention mechanism, each position in the input sequence is represented by a vector, and the model computes a weighted sum of these vectors based on their relative importance. This is done using a set of learnable parameters called the attention weights, which are computed using a function that takes into account the similarity between the input vectors at different positions.
+The attention weights are then used to compute a weighted sum of the input vectors, which gives the model a sense of what it should pay attention to when making predictions. This allows the model to capture dependencies between different parts of the input sequence, which can be useful for tasks such as language modeling and machine translation.
+Overall, the self-attention mechanism in a transformer is a powerful tool for capturing the relationships between different parts of the input sequence, and has been shown to be effective for a wide range of natural language processing tasks.",57,241,13.6,False
+Q3 Transformers,How does the self-attention mechanism in a transformer work?,Few-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is gradient descent?
+
+[ASSISTANT]
+Gradient descent is an optimization method that finds model parameters by repeatedly moving them in the direction that most reduces the loss. At each step it computes the gradient (the slope of the loss with respect to every parameter) and subtracts a small multiple of it, set by the learning rate.
+
+Example: fitting a line to house prices, the algorithm starts with a random slope and intercept, measures the squared error, and nudges both values downhill until the error stops shrinking.
+
+Pitfall: a learning rate that is too large makes the loss bounce or diverge; one that is too small makes training painfully slow.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is k-fold cross-validation?
+
+[ASSISTANT]
+K-fold cross-validation estimates how well a model will perform on unseen data. The dataset is split into k equal folds; the model is trained k times, each time holding out a different fold for evaluation, and the k scores are averaged.
+
+Example: with 5-fold cross-validation on 1,000 emails, each model trains on 800 emails and is scored on the remaining 200, and the final accuracy is the mean of the five scores.
+
+Pitfall: preprocessing such as scaling must be fit inside each training fold; fitting it on all the data first leaks information and makes the estimate too optimistic.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: How does the self-attention mechanism in a transformer work?
+","The self-attention mechanism in a transformer is a way to allow the model to focus on different parts of the input sequence when making predictions. It works by computing a weighted sum of the input tokens based on their relative importance to the current token being predicted.
+
+In essence, the self-attention mechanism takes the current token and compares it to all other tokens in the sequence. It calculates a score for each token based on how similar they are to the current token, and then sums up these scores to get a final score for the current token. This final score is then used to weight the input tokens and generate the output prediction.
+
+The self-attention mechanism allows the transformer to capture long-range dependencies between tokens in the input sequence, which is important for tasks like language modeling and translation where the meaning of a word can depend on its context.",392,168,10.2,False
+Q3 Transformers,How does the self-attention mechanism in a transformer work?,Structured/role,"[SYSTEM]
+You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
+
+[USER]
+Explain: How does the self-attention mechanism in a transformer work?
+
+Respond in Markdown using exactly these five labelled sections:
+**Definition:** 1-2 sentences.
+**How it works:** 2-4 sentences.
+**Concrete example:** one short, specific scenario.
+**Common pitfall:** 1-2 sentences.
+**Key takeaway:** one sentence.
+
+Keep the whole answer under 200 words. If you are unsure of a fact, say so instead of guessing.
+","### Definition
+The self-attention mechanism in a transformer is a key component that allows the model to weigh the importance of different parts of the input sequence independently. It computes attention scores between each pair of tokens in the sequence based on their similarity, which is then used to weight the final output.
+
+### How it works
+The self-attention mechanism operates by computing a score for each token in the sequence with respect to every other token. This score is determined by the dot product of the token's embedding vector with the embedding vectors of all other tokens, normalized by the square root of the dimensionality of the embeddings. The resulting scores are then passed through a softmax function to obtain probabilities that sum up to one, indicating the relative importance of each token in the context of the current token.
+
+### Concrete example
+Consider a simple transformer model where we have two tokens, ""hello"" and ""world"". The self-attention mechanism would compute the attention score between ""hello"" and ""world"" as follows:
+
+- Embedding vectors: `e_h` for ""hello"" and `e_w` for ""world"".
+- Dot product: `e_h · e_w`.
+- Normalization: `sqrt(d)`, where `d` is the dimensionality of the embeddings.
+- Softmax: `softmax(σ)`.
+
+The result is a probability distribution over the possible tokens, indicating how much each token should be weighted in the final output.
+
+### Common pitfall
+A common pitfall is misunderstanding the role of the softmax function. While the softmax function normalizes the scores into probabilities, it does not necessarily mean that the highest scoring token will always be selected. Instead, the probabilities reflect the relative importance of each token in the context of the current token",168,350,23.7,True
+Q4 Data leakage,"What is data leakage in a machine learning pipeline, and how can it be prevented?",Zero-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is data leakage in a machine learning pipeline, and how can it be prevented?
+","Data leakage occurs when information from the test set leaks into the training set during the model building process. This can happen if the test set is not properly isolated or if there are unintended interactions between the training and test sets. Data leakage can lead to overfitting on the test set and poor generalization of the model to new data.
+To prevent data leakage, it is important to ensure that the test set is completely independent of the training set. This can be achieved by splitting the data into separate training and test sets at the beginning of the modeling process, rather than using the same dataset for both. Additionally, it is important to carefully design the model architecture and feature engineering to avoid unintended interactions between the training and test sets. This may involve using techniques such as cross-validation or stratified sampling to ensure that the test set is representative of the overall population.",62,172,10.0,False
+Q4 Data leakage,"What is data leakage in a machine learning pipeline, and how can it be prevented?",Few-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is gradient descent?
+
+[ASSISTANT]
+Gradient descent is an optimization method that finds model parameters by repeatedly moving them in the direction that most reduces the loss. At each step it computes the gradient (the slope of the loss with respect to every parameter) and subtracts a small multiple of it, set by the learning rate.
+
+Example: fitting a line to house prices, the algorithm starts with a random slope and intercept, measures the squared error, and nudges both values downhill until the error stops shrinking.
+
+Pitfall: a learning rate that is too large makes the loss bounce or diverge; one that is too small makes training painfully slow.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is k-fold cross-validation?
+
+[ASSISTANT]
+K-fold cross-validation estimates how well a model will perform on unseen data. The dataset is split into k equal folds; the model is trained k times, each time holding out a different fold for evaluation, and the k scores are averaged.
+
+Example: with 5-fold cross-validation on 1,000 emails, each model trains on 800 emails and is scored on the remaining 200, and the final accuracy is the mean of the five scores.
+
+Pitfall: preprocessing such as scaling must be fit inside each training fold; fitting it on all the data first leaks information and makes the estimate too optimistic.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is data leakage in a machine learning pipeline, and how can it be prevented?
+","Data leakage occurs when information from the test set leaks into the training set, making the model overfit to the test set. This can happen if the test set is not properly isolated from the training set during the modeling process.
+
+To prevent data leakage, you should:
+
+1. Use a separate validation set: Split your data into training, validation, and test sets. The validation set is used to tune hyperparameters and select the best model architecture, while the test set is used to evaluate the final performance of the model.
+
+2. Use stratified sampling: When splitting the data into training and test sets, ensure that the distribution of classes in both sets is similar to the original dataset. This helps to avoid biasing the model towards certain classes.
+
+3. Use cross-validation: Instead of using a single test set, use cross-validation to evaluate the model's performance on multiple subsets of the data. This helps to reduce the risk of overfitting and provides a more robust estimate of the model's generalization ability.
+
+4. Use techniques like data augmentation: Data augmentation involves generating new training examples by applying transformations to existing ones. This helps to increase the diversity of the training set and reduce the risk of overfitting.
+
+By implementing these strategies, you can minimize data leakage and improve the reliability and generalizability of your machine learning models.",397,269,22.6,False
+Q4 Data leakage,"What is data leakage in a machine learning pipeline, and how can it be prevented?",Structured/role,"[SYSTEM]
+You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
+
+[USER]
+Explain: What is data leakage in a machine learning pipeline, and how can it be prevented?
+
+Respond in Markdown using exactly these five labelled sections:
+**Definition:** 1-2 sentences.
+**How it works:** 2-4 sentences.
+**Concrete example:** one short, specific scenario.
+**Common pitfall:** 1-2 sentences.
+**Key takeaway:** one sentence.
+
+Keep the whole answer under 200 words. If you are unsure of a fact, say so instead of guessing.
+","**Definition:** Data leakage occurs when information from the test set leaks into the training set during the model training process. This happens when features used for feature engineering or model selection are derived from the test set, leading to biased models that perform poorly on unseen data.
+
+**How it works:** During training, the model learns patterns from both the training and test sets. If the test set features are used to create new features or to select hyperparameters, these new features can contain information about the test set, which then leaks into the training set. This leakage can lead to overfitting on the test set and poor generalization to new data.
+
+**Concrete example:** Suppose you're building a spam filter and your dataset includes emails labeled as spam or not spam. To improve the model, you decide to add a feature that predicts whether an email contains any keywords related to spam. However, if you use this keyword feature on the test set before training, it will contain information about what constitutes spam, leaking into the training set. This can make the model overly confident in its predictions on the test set, leading to poor performance.
+
+**Common pitfall:** Not properly validating the model by ensuring that the test set is completely independent of the training set. This oversight allows the model to learn from the test set during training, leading to data leakage.
+
+**Key takeaway:** Always ensure that the test set is completely independent of the training set to prevent data leakage. This means that no part of the test set should be used for feature engineering or model selection until after the model has been trained on the full dataset.",173,320,24.8,False
+Q5 Precision/recall,"In binary classification, what is the difference between precision and recall, and when would you prioritize each?",Zero-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: In binary classification, what is the difference between precision and recall, and when would you prioritize each?
+","In binary classification, precision and recall are two important metrics used to evaluate the performance of a model. Precision measures the proportion of true positive predictions out of all positive predictions made by the model. Recall, on the other hand, measures the proportion of true positive predictions out of all actual positive cases.
+Precision is typically prioritized when there are very few false positives, as it helps to minimize the number of incorrect positive predictions. For example, if a model is predicting whether an email is spam or not, and we want to minimize the number of false positives (i.e., emails that are incorrectly classified as spam), then precision would be a more important metric to consider.
+Recall, on the other hand, is typically prioritized when there are many false negatives, as it helps to maximize the number of correct positive predictions. For example, if a model is predicting whether a patient has a disease or not, and we want to maximize the number of correct positive predictions (i.e., patients who actually have the disease), then recall would be a more important metric to consider.
+In general, it is often desirable to balance both precision and recall, and to choose the appropriate metric based on the specific requirements of the problem at hand.",65,246,14.0,False
+Q5 Precision/recall,"In binary classification, what is the difference between precision and recall, and when would you prioritize each?",Few-shot,"[SYSTEM]
+You are a helpful assistant.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is gradient descent?
+
+[ASSISTANT]
+Gradient descent is an optimization method that finds model parameters by repeatedly moving them in the direction that most reduces the loss. At each step it computes the gradient (the slope of the loss with respect to every parameter) and subtracts a small multiple of it, set by the learning rate.
+
+Example: fitting a line to house prices, the algorithm starts with a random slope and intercept, measures the squared error, and nudges both values downhill until the error stops shrinking.
+
+Pitfall: a learning rate that is too large makes the loss bounce or diverge; one that is too small makes training painfully slow.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: What is k-fold cross-validation?
+
+[ASSISTANT]
+K-fold cross-validation estimates how well a model will perform on unseen data. The dataset is split into k equal folds; the model is trained k times, each time holding out a different fold for evaluation, and the k scores are averaged.
+
+Example: with 5-fold cross-validation on 1,000 emails, each model trains on 800 emails and is scored on the remaining 200, and the final accuracy is the mean of the five scores.
+
+Pitfall: preprocessing such as scaling must be fit inside each training fold; fitting it on all the data first leaks information and makes the estimate too optimistic.
+
+[USER]
+Explain the following concept to a first-year graduate student in data science who knows Python but is new to machine learning.
+
+Question: In binary classification, what is the difference between precision and recall, and when would you prioritize each?
+","Precision and recall are two important metrics used in binary classification to evaluate the performance of a model.
+
+Precision is the ratio of true positive predictions to the total number of positive predictions made by the model. It measures the proportion of positive predictions that were actually correct. A high precision means that the model is not making many false positives.
+
+Recall, on the other hand, is the ratio of true positive predictions to the total number of actual positive cases in the dataset. It measures the proportion of actual positive cases that were correctly identified by the model. A high recall means that the model is not missing many actual positive cases.
+
+When to prioritize precision vs. recall depends on the specific use case:
+
+- If the cost of false negatives is high (e.g., medical diagnosis), then you might want to prioritize recall.
+- If the cost of false positives is high (e.g., spam filtering), then you might want to prioritize precision.
+
+In general, it's often a good idea to balance precision and recall by adjusting the threshold at which predictions are made. For example, you could set a higher threshold for true positives to increase recall, while also setting a lower threshold for false positives to increase precision.",400,239,13.8,False
+Q5 Precision/recall,"In binary classification, what is the difference between precision and recall, and when would you prioritize each?",Structured/role,"[SYSTEM]
+You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
+
+[USER]
+Explain: In binary classification, what is the difference between precision and recall, and when would you prioritize each?
+
+Respond in Markdown using exactly these five labelled sections:
+**Definition:** 1-2 sentences.
+**How it works:** 2-4 sentences.
+**Concrete example:** one short, specific scenario.
+**Common pitfall:** 1-2 sentences.
+**Key takeaway:** one sentence.
+
+Keep the whole answer under 200 words. If you are unsure of a fact, say so instead of guessing.
+","### Definition
+
+Precision and recall are two important metrics used in evaluating the performance of a binary classifier. Precision measures the proportion of true positive predictions among all positive predictions made by the model. Recall, on the other hand, measures the proportion of actual positives that were correctly identified by the model.
+
+### How it works
+
+Precision focuses on minimizing false positives, ensuring that only relevant items are flagged as positive. Recall, conversely, ensures that all relevant items are not missed. The goal is to balance both metrics to achieve optimal performance.
+
+### Concrete example
+
+Imagine you are building a spam filter for emails. Precision would be high if your model flags many non-spam emails as spam, but it might also flag some legitimate emails as spam. Recall would be high if your model correctly identifies most spam emails, even if it occasionally flags some non-spam emails as spam.
+
+### Common pitfall
+
+A common pitfall is focusing too much on one metric at the expense of the other. For instance, increasing precision might lead to a decrease in recall, or vice versa. It's crucial to consider both metrics together to get a comprehensive understanding of the model's performance.
+
+### Key takeaway
+
+In binary classification, precision and recall are complementary metrics that should be balanced to optimize the model's performance. Prioritizing either metric alone can lead to suboptimal results, so it's essential to evaluate both and make decisions based on the specific requirements of the task.",176,291,16.3,False

@@ -1,0 +1,644 @@
+<!DOCTYPE HTML><html lang="en">
+   <head><!-- OU Search Ignore Start Here -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<script>
+(function() {
+    var origCreateElement = document.createElement;
+    document.createElement = function(tagName) {
+        var el = origCreateElement.apply(this, arguments);
+        if (tagName && typeof tagName === 'string' && tagName.toLowerCase() === 'iframe') {
+            el.setAttribute('title', 'Embedded content');
+            setTimeout(function() {
+                if (el.className && typeof el.className === 'string' && el.className.indexOf('instagram') !== -1) {
+                    el.setAttribute('title', 'Instagram embedded post');
+                } else if (el.src) {
+                    if (el.src.indexOf('youtube') !== -1 || el.src.indexOf('youtu.be') !== -1) el.setAttribute('title', 'YouTube video');
+                    else if (el.src.indexOf('vimeo') !== -1) el.setAttribute('title', 'Vimeo video');
+                    else if (el.src.indexOf('twitter.com') !== -1 || el.src.indexOf('x.com') !== -1) el.setAttribute('title', 'Twitter embedded post');
+                    else if (el.src.indexOf('facebook') !== -1) el.setAttribute('title', 'Facebook embedded content');
+                }
+            }, 0);
+        }
+        return el;
+    };
+})();
+</script>
+
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/pattern-scaffolding.css" media="all">
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/style.css?rnd=202603171737" media="all">
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/oustyles.css"/>
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/ldp/galleries/slick/slick.css" />
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/ldp/galleries/slick/slick-theme.css" />
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/ldp/galleries/slick/slick-caption.css" />
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/print.css?rnd=202503202005" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><!--
+lib.min.js combines all of the libraries we are using
+except jquery. See the project gulpfile for complete details.
+-->
+<script src="https://www.wichita.edu/_resources/js/jquery.fitvids.js" defer></script><!--
+This modernizr library is custom built by gulp after scanning CSS files.
+It will change often during production.
+-->
+<script src="https://www.wichita.edu/_resources/js/modernizr-custom.js" ></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.core.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.box.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.keyboard.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.motion.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.nest.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.timerAndImageLoader.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.touch.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.triggers.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.mediaQuery.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.accordion.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.equalizer.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.tabs.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.zf.responsiveAccordionTabs.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/add-to-calendar-button@2" async defer></script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollegeOrUniversity","@id":"https://www.wichita.edu/#organization","name":"Wichita State University","alternateName":["WSU","Wichita State"],"url":"https://www.wichita.edu/","logo":"https://www.wichita.edu/_resources/images/logo.svg","foundingDate":"1895","address":{"@type":"PostalAddress","streetAddress":"1845 Fairmount St","addressLocality":"Wichita","addressRegion":"KS","postalCode":"67260","addressCountry":"US"},"telephone":"+1-316-978-3456","sameAs":["https://en.wikipedia.org/wiki/Wichita_State_University","https://facebook.com/wichita.state/","https://x.com/wichitastate/","https://instagram.com/wichitastateu/","https://linkedin.com/school/wichita-state-university"]}</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-272026-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-272026-1');
+</script>
+<!-- Google Tag Manager --> 
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': 
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], 
+j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src= 
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); 
+})(window,document,'script','dataLayer','GTM-MHGLJ47');</script> 
+<!-- End Google Tag Manager -->
+<!-- Google Tag Manager WSU initiated -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WTTFZLZ');</script>
+<!-- End Google Tag Manager 2-->
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '189100839458926');
+  fbq('track', 'PageView');
+</script>
+<!-- End Facebook Pixel Code --> 
+
+<!-- Hotjar Tracking Code -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3915390,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+<!-- End Hotjar -->
+
+<script src="https://app.heyhalda.com/widgets/smart-forms/cl1uwshzn02y408w1ph1vt3db.js" async defer></script>
+<!-- OU Search Ignore End Here -->
+      <title>Graduate Admissions International Application Checklist</title>
+      <meta name="Description" content="Apply to graduate school at Wichita State as an international applicant. ">
+      <meta name="Keywords" content="Graduate Admissions, graduate school, grad school, Wichita, Kansas, Witchita, Wichata, research, graduate program, Masters, doctorate, doctoral, grad program, graduate programs, grad programs, PhD, MA, MS, certificate, Wichita, Midwest, Central"><script type="text/javascript">
+					var page_url="https://www.wichita.edu/admissions/graduate/checklist-international.php";
+				</script><meta name="dynamicContentTracking" data-modern-campus-p13n-account="0eb48fe7-281b-43a8-9573-965b64e2ca6a" data-dynamic-content='{"dynamicContent":[{"uuid":"34c01dee-2a19-454a-8494-513eb613c098","type":"BLOCK"}]}'>
+<script type="text/javascript" src="https://www.wichita.edu/cms-p13n.js"></script>
+<script type="text/javascript" src="https://matomo.personalization.moderncampus.net/matomo.js"></script>
+</head>
+   <body><!-- OU Search Ignore Start Here --><header class="global-header">
+   <div class="global-header__utility">
+      <nav class="utility-nav" role="navigation" aria-label="Utility Navigation">
+         <div class="toplinks__buttons"><a href="/administration/president/ChiefStaff.php" class="button">Leadership</a><a href="/about/innovation/index.php" class="button">Innovation at WSU</a><a href="/research/index.php" class="button">Research</a><a href="/directories/index.php" class="button">Directories</a><a href="https://give.wichita.edu/campaigns/64591/donations/" class="button" target="_blank" rel="noopener">Give to WSU</a><a href="https://mywsu.wichita.edu/" class="button">myWSU</a><a href="https://wichita.edu/onestop" class="button">OneStop</a></div>
+         <div class="quicklinks"><button class="quicklinks__toggle utility-button">Quick Links<svg class="icon" title="Open Quicklinks"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg></button><nav class="quicklinks__overlay" aria-label="Quick Links">
+               <div class="quicklinks__overlay-wrapper"><button class="quicklinks__toggle"><svg class="icon" title="Close Menu"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--close"></use></svg><span class="show-for-sr">Close Menu</span></button>
+                  <form class="search-bar" action="/search/">
+	<div class="search-bar__form">
+		<label class="show-for-sr" for="searchField">Search</label> 
+		<input name="q" class="" type="text" placeholder="Search This Site" id="searchField"/> <input type="submit" class="button" value="Search"/>
+	</div>
+</form>
+							
+<div class="quicklinks__nav-wrapper">
+                     <nav class="main-nav" role="navigation" aria-label="Quick Link Main Navigation"><button class="menu-toggle quicklinks__toggle button--accent button--large"><svg class="icon" title="Open Menu"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg><span class="show-for-sr">Close Menu</span></button><div class="main-nav__links"><a href="/academics/index.php">ACADEMICS</a><a href="/admissions/index.php">ADMISSIONS</a><a href="/student_life/index.php">STUDENT LIFE</a><a href="https://goshockers.com" target="_blank">ATHLETICS</a><a href="/about/index.php">ABOUT</a><a href="https://my.wsu-info.org/apply-get-started">APPLY NOW</a></div>
+                     </nav>
+                     <div class="quicklinks__list toplinks__list">
+                        <ul>
+                           <li><a href="/administration/president/ChiefStaff.php">Leadership</a></li>
+                           <li><a href="/about/innovation/index.php">Innovation at WSU</a></li>
+                           <li><a href="/research/index.php">Research</a></li>
+                           <li><a href="/directories/index.php">Directories</a></li>
+                           <li><a href="https://give.wichita.edu/campaigns/64591/donations/" target="_blank" rel="noopener">Give to WSU</a></li>
+                           <li><a href="https://mywsu.wichita.edu/">myWSU</a></li>
+                           <li><a href="https://wichita.edu/onestop">OneStop</a></li>
+                        </ul>
+                     </div>
+                     <div class="quicklinks__list">
+                        <ul>
+                           <li><a href="/services/registrar/calendars/index.php" target="_self">Academic Calendar</a></li>
+                           <li><a href="https://my.wsu-info.org/apply-get-started" target="_self">Apply Now!</a></li>
+                           <li><a href="/directories/directory-a-z.php" target="_self">A-Z Directory</a></li>
+                           <li><a href="https://blackboard.wichita.edu/" target="_blank" rel="noopener">Blackboard</a></li>
+                           <li><a href="/calendar/index.php" target="_self">Campus Events</a></li>
+                           <li><a href="https://jobs.wichita.edu" target="_self">Careers and Employment</a></li>
+                           <li><a href="/about/office_hours/index.php" target="_self">Office Hours</a></li>
+                           <li><a href="/about/policy/index.php" target="_self">Policies and Procedures</a></li>
+                           <li><a href="/services/registrar/schedule_of_courses.php" target="_self">Schedule of Courses</a></li>
+                           <li><a href="https://wichita.campuslabs.com/engage/events" target="_self">ShockerSync - Student Events</a></li>
+                           <li><a href="https://shockerstore.com" target="_blank" rel="noopener">Shocker Store</a></li>
+                           <li><a href="https://portal.office.com" target="_blank" rel="noopener">Student Webmail</a></li>
+                           <li><a href="/services/its/userservices/index.php" target="_self">Technology HelpDesk</a></li>
+                           <li><a href="/admissions/undergraduate/transfertowsu/index.php" target="_self">Transfer to WSU</a></li>
+                           <li><a href="/services/libraries/index.php" target="_blank" rel="noopener">University Libraries</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </nav>
+         </div><button class="utility-button search-toggle"><svg class="icon" title="Open Search"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--search"></use></svg>Search</button></nav>
+   </div>
+   <div class="global-header__main">
+      <div class="global-header__logo"><a href="/" class="logo"><img src="/_resources/images/logo.svg" alt="Wichita State University Logo"></a><img src="/_resources/images/logo-blacktype.svg" alt="Wichita State University Logo" class="print_logo"></div>
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation"><button class="menu-toggle quicklinks__toggle button--accent button--large"><svg class="icon" title="Open Menu"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg><span class="show-for-sr">Close Menu</span></button><div class="main-nav__links"><a href="/academics/index.php">ACADEMICS</a><a href="/admissions/index.php">ADMISSIONS</a><a href="/student_life/index.php">STUDENT LIFE</a><a href="https://goshockers.com" target="_blank">ATHLETICS</a><a href="/about/index.php">ABOUT</a><a href="https://my.wsu-info.org/apply-get-started">APPLY NOW</a></div>
+      </nav>
+   </div>
+</header><!-- OU Search Ignore End Here -->
+      <main class="main">         <header class="page-header page-header--hero">
+            <div class="page-header__bar">
+               <div class="page-header__page-title">
+                  <h1 class="headline-group"><span class="head">International Graduate Application Checklist</span></h1>
+               </div>
+               <div class="section-nav">
+                  <div class="section-nav__toggle">
+                     <div class="section-nav__toggle-wrapper"><button class="toggleSectionNav primary-toggle">Section Menu <svg class="icon" title="Open Section Links"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg></button></div>
+                  </div>
+                  <nav>
+                     <ul><li><a href="/admissions/graduate/index.php">Graduate Admissions</a></li> 
+<li><a href="/admissions/graduate/application-checklist-splitter.php">Apply</a></li> 
+<li><a href="/admissions/graduate/tuition-splitter.php">Basic Tuition and Costs</a></li> 
+<li><a href="/admissions/graduate/deadlines.php">Deadlines</a></li> 
+<li><a href="/academics/graduate_school/degree-coordinators.php">Graduate Coordinators</a></li> 
+<li><a href="/admissions/graduate/international.php">International Graduate Admissions</a></li> 
+<li><a href="/admissions/graduate/grad-certificate-declaration-form.php">Graduate Certificate Declaration Form</a></li> 
+<li><a href="/admissions/graduate/grad-credit-for-undergrads.php">Graduate Credit for Undergraduate Students</a></li> 
+<li><a href="/academics/graduate_school/index.php">Graduate School</a></li> 
+</ul>
+                  </nav>
+               </div>
+            </div>
+            <div class="page-header__hero"><img src="/admissions/graduate/_images/tm-ulrich-img_3877_3000x2250.jpg" alt="Two students collaborate in the Ulrich Museum's study center."></div>
+         </header>
+         <div class="main-wrapper has-sidebar">
+            <section class="main-content">
+               <div data-id="34c01dee-2a19-454a-8494-513eb613c098" data-modern-campus-p13n-account="0eb48fe7-281b-43a8-9573-965b64e2ca6a" data-modern-campus-p13n-type="Block" data-modern-campus-p13n-based-on="Geolocation">
+                  <div hidden data-id="34c01dee-2a19-454a-8494-513eb613c098-default">
+                     <div style="display:none;">&nbsp;</div>
+                     </div>
+                  <div hidden data-id="ef62de2a-c10f-40fb-b93a-89efeee6f631">
+                     <div class="sidebar">
+                        <div class="callout callout--tertiary &nbsp;">
+                           <h2 class="heading4">Attention: You may be unable to apply to receive an F1 Visa</h2>
+                           
+                           <p>The United States federal government is currently preventing some prospective students
+                              from entering the United States. To see if you are a citizen from a restricted country,
+                              <strong>⁠<a title="New window: White House Memorandum on Entry Restrictions" href="https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-further-restricts-and-limits-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states/" target="_blank" rel="noopener">review the White House Memorandum</a></strong>. If you are seeing this, your IP address indicates that you may reside in a country
+                              with restrictions. Before applying, Graduate Admissions encourages you to verify that
+                              you are eligible for access to the United States. We may be able to provide some assistance,
+                              please contact <strong><a href="mailto:graduate.admissions@wichita.edu?subject=Question%20about%20F1%20Visa%20Entry%20Restrictions">graduate.admissions@wichita.edu</a></strong>.</p>
+                           </div>
+                     </div>
+                  </div>
+                  <div hidden data-id="8d03c8ca-6ff5-4e23-b6d6-7ad6752667e8">
+                     <div class="sidebar">
+                        <div class="callout callout--tertiary &nbsp;">
+                           <h2 class="heading4">Attention: You may be unable to apply to receive an F1 Visa</h2>
+                           
+                           <p>The United States federal government is currently preventing some prospective students
+                              from entering the United States. To see if you are a citizen from a restricted country,
+                              <strong>⁠<a title="New window: White House Memorandum on Entry Restrictions" href="https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-further-restricts-and-limits-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states/" target="_blank" rel="noopener">review the White House Memorandum</a></strong>. If you are seeing this, your IP address indicates that you may reside in a country
+                              with restrictions. Before applying, Graduate Admissions encourages you to verify that
+                              you are eligible for access to the United States. We may be able to provide some assistance,
+                              please contact <strong><a href="mailto:graduate.admissions@wichita.edu?subject=Question%20about%20F1%20Visa%20Entry%20Restrictions">graduate.admissions@wichita.edu</a></strong>.</p>
+                           </div>
+                     </div>
+                  </div>
+               </div>
+               
+               <p>&nbsp;</p>
+               
+               <h2 class="heading3">Complete your graduate application in six steps.</h2>
+               
+               <p>All international applicants must have a bachelor’s degree from a regionally accredited
+                  institution or a recognized institution in another country whose requirements for
+                  the bachelor’s degree are substantively equivalent to a U.S. bachelor’s degree. GRE
+                  is <strong>not</strong> required.</p>
+               
+               <p>The basis on which credits are awarded for the bachelor’s degree must be consistent
+                  with Wichita State's policies and procedures for awarding such credit.</p>
+               
+               <p>More details on general Graduate Admissions requirements can be found in the <strong><a href="http://catalog.wichita.edu/graduate/admission-graduate-study/admission-application/">graduate catalog</a></strong>.</p>
+               
+               <p><!--StartFragment --><em><span class="cf0">Not an international applicant? <strong><a href="/admissions/graduate/checklist-domestic.php">Find the domestic application steps here</a></strong>.</span></em>
+                  <!--EndFragment --></p>
+               
+               <hr>
+               
+               <h3 class="heading4"><img src="/admissions/graduate/_images/01_arrow.jpg" alt="Step 1" width="64" height="50"> Determine your admission type</h3>
+               
+               <p>Will you need degree admission or non-degree admission? <strong><a href="/admissions/graduate/application-status-degree-nondegree.php">Learn more about degree and non-degree admission</a></strong>.</p>
+               
+               <p>Typically international students who will require an F-1 visa cannot be considered
+                  for non-degree status or online programs. International students who wish to remain
+                  in their home country while studying may apply for online programs.</p>
+               
+               <p><a href="/admissions/graduate/international.php"><strong>Additional information</strong></a> international applicants should consider, including: STEM Designated programs, ineligible
+                  programs, arrival deadlines, and more.</p>
+               
+               <h3 class="heading4"><img src="/admissions/graduate/_images/02_arrow.jpg" alt="Step 2" width="64" height="49"> View program information</h3>
+               
+               <div class="row">
+                  <div class="col-6 col-even-pad">
+                     
+                     <p><a title="View graduate programs and certificates" href="/academics/majors/index.php"><img role="presentation" src="/admissions/graduate/_images/analytics-img_7549_800x600.jpg" alt="" width="800" height="600"></a></p>
+                     
+                     <p>Wichita State offers more than 70 graduate <strong><a href="/academics/majors/index.php">programs and certificates</a></strong>.</p>
+                     </div>
+                  <div class="col-6 col-even-pad">
+                     
+                     <p><a title="Find your program's coordinator" href="/academics/graduate_school/degree-coordinators.php"><img role="presentation" src="/admissions/graduate/_images/advisor-coordinator-4G6A6661_800x600.jpg" alt="" width="800" height="600"></a></p>
+                     
+                     <p>Additional questions about the program can be directed to the <strong><a title="Find your program's coordinator" href="/academics/graduate_school/degree-coordinators.php">graduate coordinator</a></strong>.</p>
+                     </div>
+               </div>
+               
+               <h3 class="heading4"><img src="/admissions/graduate/_images/03_arrow.jpg" alt="Step 3" width="64" height="49"> Review deadlines and gather application materials</h3>
+               
+               <ul>
+                  
+                  <li>Determine the <strong><a href="/admissions/graduate/deadlines.php">deadline for your program</a></strong>.</li>
+                  
+                  <li>Determine what <strong><a href="/academics/majors/graduate.php">additional materials</a></strong> may be required by your program area.</li>
+                  </ul>
+               
+               <p>The application cannot be submitted without these items:</p>
+               
+               <ul>
+                  
+                  <li>
+                     
+                     <p>Unofficial transcripts and degree certification (if degree not posted on transcript).
+                        Unofficial transcripts must be obtained from each institution you have attended before
+                        submitting your graduate application. You will need to order a secure PDF or have
+                        a paper copy sent directly to yourself. Both of these are considered unofficial because
+                        they are sent directly to you rather than directly from the institution to our office.
+                        For Wichita State students, you will need to obtain unofficial transcripts as well.
+                        You can access your transcript through the <strong><a href="https://wichita.edu/mywsu">myWSU portal</a></strong> or obtain an unofficial paper copy from your undergraduate advising office to be
+                        scanned and uploaded.</p>
+                     </li>
+                  
+                  <li>Any documents required by your program — such as test scores, statement of purpose,
+                     resume, writing sample, etc. Refer to Step two above for more details.</li>
+                  
+                  <li>Contact information for references, if required by your program.</li>
+                  
+                  <li>Application fee. Your application cannot be completed without payment. The application
+                     fee is non-refundable, non-transferrable, and non-negotiable.</li>
+                  </ul>
+               
+               <div class="accordion" data-accordion="" data-allow-all-closed="true">
+                  <div class="accordion-item" data-accordion-item="" data-deep-link="true" data-update-history="true"><a href="#" class="accordion-title">How much is my application fee?</a><div class="accordion-content" data-tab-content=""><a id="application-fee"></a>
+                        
+                        <h3 class="heading4">Application fee information</h3>
+                        
+                        <p>All applicants to the Wichita State University Graduate School are required to pay
+                           the application fee. <strong>Application fee waivers are not provided. </strong>The fee is paid in the application after submission.&nbsp; Applying to multiple programs
+                           requires the submission a new application and fee. The fee is nonrefundable and must
+                           be paid in U.S. dollars. Applicants must pay the application fee electronically as
+                           part of the online application submission.&nbsp;</p>
+                        
+                        <p>You should apply early, and for correct term. Failure to do so may require additional
+                           applications.&nbsp;</p>
+                        
+                        <ul>
+                           
+                           <li style="text-align: left;">Priority deadline: March 1 fall semester, Aug. 31 spring semester — $75<br><strong>Extended to March 31 for Fall 2026</strong></li>
+                           
+                           <li>Secondary deadline: April 30 fall semester, Sept. 30 spring semester — $135</li>
+                           
+                           <li>Late submission: any date after secondary deadline — $175</li>
+                           
+                           <li>International deferral fee — $75</li>
+                           
+                           <li>EMBA application — $75</li>
+                           </ul>
+                        </div>
+                  </div>
+                  <div class="accordion-item" data-accordion-item="" data-deep-link="true" data-update-history="true"><a href="#" class="accordion-title">Cost of Attendance</a><div class="accordion-content" data-tab-content="">
+                        
+                        <h3 class="heading4">How much will tuition and fees cost?</h3>
+                        
+                        <p>Tuition at Wichita State University is assessed per credit hour.&nbsp; There are also fees
+                           associated with enrollment. These fees may include student service fees and college/program
+                           fees.&nbsp; Because tuition and fees vary based on a student's enrollment and degree program,
+                           we cannot provide a specific estimate.&nbsp; Please review the following resource to better
+                           understand your expected cost.&nbsp;&nbsp;</p>
+                        
+                        <ul>
+                           
+                           <li><a href="/admissions/graduate/tuition-international.php">Basic Cost of Attendance </a>- Including the funding required to receive an I-20</li>
+                           </ul>
+                        
+                        <p>If you receive a graduate assistantship position or the global select tuition discount,
+                           these will impact only the tuition portion of your total cost.&nbsp; Fees are not included
+                           in tuition discounts and awards. The Global Select tuition discount does not reduce
+                           the amount that must be shown on the financial documents to receive an I-20.&nbsp;</p>
+                        </div>
+                  </div>
+                  <div class="accordion-item" data-accordion-item="" data-deep-link="true" data-update-history="true"><a href="#" class="accordion-title">Additional application requirements</a><div class="accordion-content" data-tab-content="">
+                        
+                        <h3 class="heading4">Additional Requirements and English Proficiency</h3>
+                        
+                        <p>The materials listed below are <strong>not</strong> required to submit the application and receive an admission recommendation.</p>
+                        
+                        <p>They are <strong>required</strong> to receive final admit decision and an I-20.</p>
+                        
+                        <ul>
+                           
+                           <li>copy of passport (if available)</li>
+                           
+                           <li><strong><a href="http://webapps.wichita.edu/FinStatement/" target="_blank" rel="noopener">financial certification</a></strong></li>
+                           
+                           <li><strong><a href="/admissions/graduate/tuition-splitter.php">financial support documents</a></strong></li>
+                           
+                           <li><strong><a href="/admissions/graduate/english-proficiency.php">proof of English proficiency</a></strong></li>
+                           </ul>
+                        </div>
+                  </div>
+               </div>
+               
+               <h3 class="heading4"><img src="/admissions/graduate/_images/04_arrow.jpg" alt="Step 4" width="64" height="49">&nbsp;Complete your Online Application<sup>*</sup></h3>
+               
+               <p>The online application process includes five steps:</p>
+               
+               <ol>
+                  
+                  <li><a href="http://slate.wichita.edu/apply" target="_blank" rel="noopener"><strong>Create an account</strong></a> using your<strong> personal email address</strong>. <br><b>Do Not</b> use an address provided by an agent or third party partner. The university will communicate
+                     with you at this email address until your arrival on campus. You should retain access
+                     to this email for at least 3 years.&nbsp;</li>
+                  
+                  <li>Begin the online application form. Complete all fields. The final page will notify
+                     you if any incomplete fields are needed.</li>
+                  
+                  <li>Provide payment details for the application fee.</li>
+                  
+                  <li>Submit the application.</li>
+                  
+                  <li><a href="/admissions/graduate/application-materials-prep.php"><strong>Upload transcripts, supporting materials and supplemental items as required</strong></a>.</li>
+                  </ol>
+               
+               <h4 class="heading6"><sup>*</sup>Agents</h4>
+               
+               <p>Agents <strong>should not</strong> submit applications on behalf of students, as the account that is created will then
+                  serve as the student activity portal. Instead, please direct your students to create
+                  their own account, and submit the application and supporting materials themselves.</p>
+               
+               <h3 class="heading4"><img src="/admissions/graduate/_images/05_arrow.jpg" alt="Step 5" width="64" height="49">&nbsp;Check your application status</h3>
+               
+               <p>Initial review and admission recommendations are completed by the program to which
+                  you applied. The application process is described below:</p>
+               
+               <ul>
+                  
+                  <li>Apply to a graduate program online, submit all required materials, and pay the application
+                     fee.
+                     
+                     <ul>
+                        
+                        <li>You may access the application and check your status through the <strong><a title="Check your application status" href="https://slate.wichita.edu/apply" target="_blank" rel="noopener">application portal</a></strong>.</li>
+                        </ul>
+                     </li>
+                  
+                  <li>Check your email. We may contact you with questions about your application. If we
+                     request anything additional, you will be able to upload it directly to your student
+                     activity page within the application portal.</li>
+                  
+                  <li>The graduate program to which you applied reviews the application and forwards a recommendation
+                     for admission or denial to the Graduate School.</li>
+                  
+                  <li>Graduate Admissions reviews the application materials and the departmental recommendation
+                     and sends the official decision notification to the applicant through the application
+                     portal.</li>
+                  </ul>
+               
+               <h3 class="heading4"><img src="/admissions/graduate/_images/06_arrow.jpg" alt="Step 6" width="64" height="49"> If offered admission</h3>
+               
+               <p>Students offered admission based on uploaded documents will need to submit official
+                  materials to finalize admission, as indicated below. All required official documents
+                  should be submitted by the start of the fourth week of classes for the fall and spring
+                  semesters, and the second week for the summer semester:</p>
+               
+               <ul>
+                  
+                  <li>Have <strong><a href="/admissions/graduate/transcripts.php">official transcripts</a></strong> sent to Graduate Admissions. Transcripts and degree certificates from non-US schools
+                     may be provided when you come to the university.</li>
+                  
+                  <li>Have <strong><a href="/admissions/graduate/test-scores.php">official test scores</a></strong> sent directly to our office. At this time, Duolingo English Test, TOEFL, and IELTS
+                     score reports do not need to be sent. Graduate Admissions can verify the unofficial
+                     copies uploaded into the application.</li>
+                  </ul>
+               
+               <div class="accordion" data-accordion="" data-allow-all-closed="true">
+                  <div class="accordion-item" data-accordion-item="" data-deep-link="true" data-update-history="true"><a href="#" class="accordion-title">Levels of Admission</a><div class="accordion-content" data-tab-content=""><a id="admission-levels"></a>
+                        
+                        <h3 class="heading4">Admission Levels</h3>
+                        <a href="https://catalog.wichita.edu/graduate/admission-graduate-study/offers-admission-deferral/" class="link--rich link--has-icon" title="" target=""><svg class="icon icon-leading" title=" "><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--info"></use></svg><span>Read more about admission levels</span></a>
+                        
+                        <h4 class="heading6">Full Standing</h4>
+                        
+                        <p>Students who have fulfilled all of the admission requirements for a given program,
+                           including admission grade point average, entrance exams if required, reference and
+                           credentials if required, and have no prerequisites, may be granted admission on a
+                           full-standing basis. Students admitted to full standing are eligible for consideration
+                           for assistantships and federally-funded financial aid.</p>
+                        
+                        <h4 class="heading6">Conditional Standing</h4>
+                        
+                        <p>Students who have background deficiencies or requirements assigned by the program
+                           or Graduate School at the point of admission may be granted admission on a Conditional
+                           basis. All conditions will be stated in the acceptance letter. Students must complete
+                           all conditions within one year of matriculation unless otherwise specified in the
+                           acceptance letter. Students may be admitted with both conditions and on probation,
+                           as these two levels of admission are not exclusive. Students admitted with conditions
+                           may be eligible for federally funded financial aid, and may be considered for graduate
+                           assistantship positions for which they are qualified.</p>
+                        
+                        <p>Transfer to an appropriate nondegree category may result if the conditions are not
+                           satisfactorily met within the specified time limit. Reentry into the degree program
+                           will require reapplication, and readmission is not guaranteed. Students would be required
+                           to meet all requirements in place at the time that they reapply for reentry.</p>
+                        
+                        <h4 class="heading6">Probationary Standing</h4>
+                        
+                        <p>Students who do not meet the minimum academic requirements for full-standing degree
+                           program admission may be admitted on probation when reasonable evidence exists to
+                           indicate their ability to do satisfactory degree program work. In order to clear the
+                           probationary status, students must complete their first 9 credit hours of graded graduate-level
+                           coursework at Wichita State University with a minimum 3.000 grade point average. Only
+                           courses numbered 500 and above which are letter graded (<em>A, B, C, D, F</em>) can be used toward the 9-credit-hour requirement. <em>S/U, Bg/NBg</em> and <em>Cr/NCr</em> courses will not count toward the 9-credit-hour requirement.</p>
+                        
+                        <p>Students who have a graduate history at WSU must also raise their graduate grade point
+                           average to a 3.000 or better to be removed from probation.</p>
+                        
+                        <p>Students admitted on probation or placed on academic probation following admission
+                           may be eligible for federally-funded financial aid, and may be considered for assistantship
+                           positions in some cases.</p>
+                        
+                        <h4 class="heading6">Tentative Standing</h4>
+                        
+                        <p>This status can be used in conjunction with any of the above statuses and means that
+                           the student's admission was processed before the award of their degree. In order to
+                           clear this status, the student must submit official and attested final transcript
+                           or marksheets. If the transcript does not specifically state the title and date of
+                           the degree award, the student must also provide degree certification. The missing
+                           items must be on file no later than the end of the student's first semester of enrollment.
+                           Failure to provide this evidence will result in removal from the Graduate School.</p>
+                        </div>
+                  </div>
+               </div>
+               
+               <p><span style="font-size: 14pt;">If you have any questions or concerns at any time, please do not hesitate to contact
+                     our office at 316-978-3095, or by email at <strong><a href="mailto:graduate.admissions@wichita.edu">graduate.admissions@wichita.edu</a></strong>. </span></p>
+               
+               <p>&nbsp;</p>
+               
+               <p>The Graduate Admissions Application Checklist presents and clarifies information found
+                  in the Graduate Catalog and is not intended to contravene or supplant any Graduate
+                  Admissions policies. Please refer to the Graduate Catalog for all Graduate Admissions
+                  policies, including those found on, or linked to from, this page.</p>
+               <!-- ADDITIONAL RETURNS REQUIRED TO ALLOW ACCORDION ANCHORS TO WORK CORRECTLY --></section>
+            <aside class="sidebar">
+               <div class="sidebar">
+                  <div class="callout callout--tertiary &nbsp;">
+                     <h2 class="heading4">Contact us</h2>
+                     
+                     <p><strong>Email: <a href="mailto:graduate.admissions@wichita.edu">graduate.admissions@wichita.edu</a></strong></p>
+                     
+                     <p><strong>Phone: <a href="tele:316-978-3095">316-978-3095</a></strong></p>
+                     
+                     <p><strong>Office Location</strong><br>107 Jardine Hall</p>
+                     
+                     <p><strong>Office Hours</strong><br>8 a.m. - 5 p.m. Monday - Friday</p>
+                     
+                     <p><strong>Mailing Address</strong><br>1845 Fairmount<br>Wichita, KS 67260-0004</p>
+                     
+                     <div class="social-media"><a class="social-media--icon" title="New window: Graduate School on Facebook" href="https://www.facebook.com/WichitaStateGradSchool/" target="_blank" rel="noopener"><svg class="icon" title="facebook"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--facebook"></use></svg><span class="show-for-sr">facebook</span></a></div>
+                     </div>
+               </div>
+               
+               <p>&nbsp;</p>
+               
+               <p>&nbsp;</p>
+            </aside>
+         </div>
+      </main>
+      <!-- OU Search Ignore Start Here --><footer class="main-footer">
+   <section class="footer-top">
+      <div class="footer-top--logo-address"><a href="https://www.wichita.edu" class="logo"><img src="/_resources/images/logo-secondary.svg" alt="WSU logo"></a><div class="vcard">
+            <div class="adr">
+               <div class="street-address">1845 Fairmount St.</div><span class="locality">Wichita</span>,
+               							<span class="region">Kansas</span>&nbsp; <span class="postal-code">67260</span><div class="country-name">USA</div>
+            </div>
+            <div class="tel">(316) 978-3456</div>
+         </div>
+      </div>
+      <div class="footer-top--links">
+         <div class="button-collection"><a href="https://www.wichita.edu/about/rfi_splitter_lp.php" role="button" class="button">Request Info</a><a href="/admissions/visit_campus.php" role="button" class="button">Visit</a><a href="https://my.wsu-info.org/apply-get-started" role="button" class="button">Apply</a></div>
+         <div class="link-collection"><a href="mailto:operator@wichita.edu?subject=Contact%20Wichita%20State" class=" link--has-icon"><svg class="icon icon-leading"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--z-mashup"></use></svg><span>Contact Us</span></a><a href="https://www.youvisit.com/tour/wichita/wichitastate" class=" link--has-icon"><svg class="icon icon-leading"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--map-pin"></use></svg><span>Virtual Tour</span></a><a href="https://www.wichita.edu/map" class="link--has-icon"><svg class="icon icon-leading"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--map"></use></svg><span>Interactive Map and Directions</span></a></div>
+         <div class="footer-top--social-giving footer-top--giving"><a href="https://foundation.wichita.edu/" class="shock-the-world"><img src="/_resources/images/WSUFAE_Horizontal_White_109U.svg" alt="WSU Foundation and Alumni Engagement logo"></a><a href="https://shockerstore.com/store1/home" class="shocker-store"><img src="/_resources/images/sprites/shocker-store.svg" alt="Shocker Store Logo"></a><a href="/about/designations/age-friendly-university.php" class="shocker-store"><img src="/_resources/images/sprites/afu_logo-trimmed.svg" alt="Age Friendly University logo"></a></div>
+         <div class="footer-top--social-giving footer-top--social">
+            <div class="social-media"><a href="https://www.facebook.com/wichita.state/" class="social__link"><svg class="icon" title="Facebook"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--facebook"></use></svg><span class="show-for-sr">Facebook</span></a><a href="https://twitter.com/wichitastate/" class="social__link"><svg class="icon" title="X | Twitter"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--twitterx"></use></svg><span class="show-for-sr">X | Twitter</span></a><a href="https://www.instagram.com/wichitastateu/" class="social__link"><svg class="icon" title="Instagram"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--instagram"></use></svg><span class="show-for-sr">Instagram</span></a><a href="https://www.youtube.com/channel/UCzLkoHQTEMpWnCnG2Vvphuw/videos" class="social__link"><svg class="icon" title="YouTube"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--youtube"></use></svg><span class="show-for-sr">YouTube</span></a><a href="https://www.linkedin.com/school/wichita-state-university" class="social__link"><svg class="icon" title="Linkedin"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--linkedin"></use></svg><span class="show-for-sr">Linkedin</span></a></div>
+         </div>
+      </div>
+      <div class="footer-top--quote">
+         <div class="pullquote">
+            <div class="pullquote__quote"><span>(WSU) is unique in how many excellent opportunities students have to get relevant
+                  experience on their resume while in college.</span></div><cite class="pullquote__attribution"><span class="pullquote__first-line">Sarah Varner , </span><span class="pullquote__second-line">aerospace engineering major</span></cite></div>
+         <div class="link-collection"><a href="https://foundation.wichita.edu/alumni/">Alumni &amp; Friends</a><a href="https://give.wichita.edu/campaigns/64591/donations/new">Give to WSU</a></div>
+      </div>
+   </section>
+   <section class="footer-bottom">
+      <div class="legal-bucket">
+         <div class="link-collection">
+            <ul>
+               <li><a href="/directories/directory-a-z.php">A-Z&nbsp;Index</a></li>
+               <li><a href="https://jobs.wichita.edu">Careers and Employment</a></li>
+               <li><a href="/about/free_expression/index.php">Freedom&nbsp;of&nbsp;Expression</a></li>
+               <li><a href="/about/policy/index.php">Policies&nbsp;and&nbsp;Procedures</a></li>
+               <li><a href="/about/privacy.php">Privacy&nbsp;Policy</a></li>
+               <li><a href="/about/policy/ch_03/ch3_02.php">Notice&nbsp;of&nbsp;Nondiscrimination</a></li>
+               <li><a href="/administration/ctac/title-ix.php">Title&nbsp;IX</a></li>
+               <li><a href="/services/emergency/index.php">Campus&nbsp;Safety</a></li>
+               <li><a href="/about/access/index.php">Accessibility</a></li>
+               <li><a href="/about/public_information/index.php">Public&nbsp;Information</a></li>
+               <li><a href="https://learn.wichita.edu/">Website&nbsp;Support</a></li>
+               <li><a href="/about/free_expression/kbor_foe_statement.php">KBOR Freedom of Expression Statement</a></li>
+               <li><a href="/academics/academic_affairs/hlc/index.php">HLC Accreditation</a></li>
+            </ul>
+         </div>
+         <p><span class="copyright"><span id="directedit">© </span>2026 Wichita State University</span></p>
+      </div>
+      <div class="degree-stats"><a href="https://ksdegreestats.org/" class=""><img src="/_resources/images/degree-stats-logo.svg" alt="footer-lbbgogo"></a></div>
+   </section>
+   <section class="footer-top footer-titleix">Wichita State University (“WSU”) does not discriminate on the basis of sex in its
+      education programs, activities, admissions and employment.</section>
+</footer>
+<script src="https://www.wichita.edu/_resources/js/svg4everybody.js" defer></script> 
+<script src="https://www.wichita.edu/_resources/js/main.js?v=202511111803" defer></script> 
+<script src="https://www.wichita.edu/_resources/js/direct-edit.js?v=20220920910" defer></script>
+<script src="https://www.wichita.edu/_resources/js/nav_inc.js" defer></script>
+<script src="https://www.wichita.edu/_resources/ldp/galleries/slick/slick.min.js" defer></script>
+<script src="https://www.wichita.edu/_resources/ldp/galleries/slick/slick-start.js" defer></script>
+<script>
+$(function () {
+    var $accordionTarget = $(window.location.hash);
+    if ($accordionTarget.length) {
+		$accordionTarget.parents('.accordion-item').addClass('is-active');
+    }
+});
+</script>
+<!-- AddToAny and EAB's Mautic tracker are in analytics.inc (2026-10-22): it is included on published pages only,
+     never in the editor or preview, where EAB's my.wsu-info.org hung and held the page's load event, leaving every
+     region button dead. -->
+<!-- Third-party scripts, on published pages only (common.xsl includes this file when $ou:action = 'pub'; moved here
+     from footcode.inc 2026-10-22: in the editor a hanging tracker held the page's load event, which MC waits for to
+     make the region buttons). $exclude is the HIPAA switch set by trackers.php in headcode.inc. -->
+<script async src="https://static.addtoany.com/menu/page.js"></script>
+<script>
+/* EAB's Mautic loader, its script added only after the page has loaded (2026-10-22): while my.wsu-info.org hung, an
+   async script still pending held the load event that www's own scripts wait for (DirectEdit, Foundation, slick).
+   mt() queues the pageview at once; mtc.js sends it when it arrives. */
+(function(w,d,t,u,n){w['MauticTrackingObject']=n;
+w[n]=w[n]||function(){(w[n].q=w[n].q||[]).push(arguments)};
+function go(){var a=d.createElement(t),m=d.getElementsByTagName(t)[0];a.async=1;a.src=u;m.parentNode.insertBefore(a,m);}
+if(d.readyState==='complete'){go();}else{w.addEventListener('load',go);}
+})(window,document,'script','https://my.wsu-info.org/mtc.js','mt');
+mt('send', 'pageview');
+</script>
+<!-- End EAB Code -->
+      <div id="hidden" style="display:none;"><a id="de" href="https://a.cms.omniupdate.com/11/?skin=oucampus&amp;account=wsu&amp;site=www&amp;action=de&amp;path=/admissions/graduate/checklist-international.pcf"> © </a></div>
+      <!-- OU Search Ignore End Here --><!-- ouc:info uuid="5e6e23c1-6cbd-467a-aa91-61a99fdd8470"/ --></body>
+</html>

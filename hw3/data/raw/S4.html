@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- OU Search Ignore Start Here -->
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<script>
+(function() {
+    var origCreateElement = document.createElement;
+    document.createElement = function(tagName) {
+        var el = origCreateElement.apply(this, arguments);
+        if (tagName && typeof tagName === 'string' && tagName.toLowerCase() === 'iframe') {
+            el.setAttribute('title', 'Embedded content');
+            setTimeout(function() {
+                if (el.className && typeof el.className === 'string' && el.className.indexOf('instagram') !== -1) {
+                    el.setAttribute('title', 'Instagram embedded post');
+                } else if (el.src) {
+                    if (el.src.indexOf('youtube') !== -1 || el.src.indexOf('youtu.be') !== -1) el.setAttribute('title', 'YouTube video');
+                    else if (el.src.indexOf('vimeo') !== -1) el.setAttribute('title', 'Vimeo video');
+                    else if (el.src.indexOf('twitter.com') !== -1 || el.src.indexOf('x.com') !== -1) el.setAttribute('title', 'Twitter embedded post');
+                    else if (el.src.indexOf('facebook') !== -1) el.setAttribute('title', 'Facebook embedded content');
+                }
+            }, 0);
+        }
+        return el;
+    };
+})();
+</script>
+
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/pattern-scaffolding.css" media="all">
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/style.css?rnd=202603171737" media="all">
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/oustyles.css"/>
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/ldp/galleries/slick/slick.css" />
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/ldp/galleries/slick/slick-theme.css" />
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/ldp/galleries/slick/slick-caption.css" />
+<link rel="stylesheet" href="https://www.wichita.edu/_resources/css/print.css?rnd=202503202005" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><!--
+lib.min.js combines all of the libraries we are using
+except jquery. See the project gulpfile for complete details.
+-->
+<script src="https://www.wichita.edu/_resources/js/jquery.fitvids.js" defer></script><!--
+This modernizr library is custom built by gulp after scanning CSS files.
+It will change often during production.
+-->
+<script src="https://www.wichita.edu/_resources/js/modernizr-custom.js" ></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.core.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.box.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.keyboard.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.motion.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.nest.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.timerAndImageLoader.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.touch.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.triggers.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.util.mediaQuery.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.accordion.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.equalizer.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.tabs.js" defer></script>
+<script src="https://www.wichita.edu/_resources/js/foundation.zf.responsiveAccordionTabs.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/add-to-calendar-button@2" async defer></script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollegeOrUniversity","@id":"https://www.wichita.edu/#organization","name":"Wichita State University","alternateName":["WSU","Wichita State"],"url":"https://www.wichita.edu/","logo":"https://www.wichita.edu/_resources/images/logo.svg","foundingDate":"1895","address":{"@type":"PostalAddress","streetAddress":"1845 Fairmount St","addressLocality":"Wichita","addressRegion":"KS","postalCode":"67260","addressCountry":"US"},"telephone":"+1-316-978-3456","sameAs":["https://en.wikipedia.org/wiki/Wichita_State_University","https://facebook.com/wichita.state/","https://x.com/wichitastate/","https://instagram.com/wichitastateu/","https://linkedin.com/school/wichita-state-university"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOccupationalProgram","@id":"https://www.wichita.edu/academics/majors/computer_science_ms_184.php#program","name":"Computer Science","url":"https://www.wichita.edu/academics/majors/computer_science_ms_184.php","description":"A Master of Science (MS) in computer science from Wichita State will prepare you for a high-paying, high-demand career—as well as for success in a future Ph.D. program. You'll have access to some of the best research facilities in the country and the chance to work and research with faculty and industry professionals on campus and throughout Kansas' largest city.","programType":"Master's Degree","educationalCredentialAwarded":"Master of Science","educationalProgramMode":"onsite","provider":{"@type":"EducationalOrganization","name":"College of Engineering","parentOrganization":{"@id":"https://www.wichita.edu/#organization"},"url":"https://www.wichita.edu/academics/engineering/index.php","department":{"@type":"EducationalOrganization","name":"School of Computing","url":"https://www.wichita.edu/academics/engineering/SoC/index.php"}},"image":"https://www.wichita.edu/academics/majors/_images/soc-computer-science-ms_800x600.jpg","subjectOf":{"@type":"WebPage","name":"Catalog requirements","url":"https://catalog.wichita.edu/graduate/engineering/school-computing/ms-computer-science/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.wichita.edu/academics/majors/computer_science_ms_184.php","inLanguage":"en","dateModified":"2026-10-27"},"numberOfCredits":30}</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-272026-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-272026-1');
+</script>
+<!-- Google Tag Manager --> 
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': 
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], 
+j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src= 
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); 
+})(window,document,'script','dataLayer','GTM-MHGLJ47');</script> 
+<!-- End Google Tag Manager -->
+<!-- Google Tag Manager WSU initiated -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WTTFZLZ');</script>
+<!-- End Google Tag Manager 2-->
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '189100839458926');
+  fbq('track', 'PageView');
+</script>
+<!-- End Facebook Pixel Code --> 
+
+<!-- Hotjar Tracking Code -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3915390,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+<!-- End Hotjar -->
+
+<script src="https://app.heyhalda.com/widgets/smart-forms/cl1uwshzn02y408w1ph1vt3db.js" async defer></script>
+<!-- OU Search Ignore End Here -->
+	<title>Details: Computer Science, Master&#039;s, ENG</title>
+	<meta name="description" content="A Master of Science (MS) in computer science from Wichita State will prepare you for a high-paying, high-demand career—as well as for success in a future Ph.D. program. You&#039;ll have access to some of the best research facilities in the country and the chance to work and research with faculty and industry professionals on campus and throughout Kansas&#039; largest city.">
+	<link rel="stylesheet" href="/academics/majors/assets/degree-map.css?v=1791491525">
+	<link rel="canonical" href="/academics/majors/computer_science_ms_184.php">
+</head>
+<body class="majors-old">
+<!-- OU Search Ignore Start Here -->
+<header class="global-header">
+   <div class="global-header__utility">
+      <nav class="utility-nav" role="navigation" aria-label="Utility Navigation">
+         <div class="toplinks__buttons"><a href="/administration/president/ChiefStaff.php" class="button">Leadership</a><a href="/about/innovation/index.php" class="button">Innovation at WSU</a><a href="/research/index.php" class="button">Research</a><a href="/directories/index.php" class="button">Directories</a><a href="https://give.wichita.edu/campaigns/64591/donations/" class="button" target="_blank" rel="noopener">Give to WSU</a><a href="https://mywsu.wichita.edu/" class="button">myWSU</a><a href="https://wichita.edu/onestop" class="button">OneStop</a></div>
+         <div class="quicklinks"><button class="quicklinks__toggle utility-button">Quick Links<svg class="icon" title="Open Quicklinks"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg></button><nav class="quicklinks__overlay" aria-label="Quick Links">
+               <div class="quicklinks__overlay-wrapper"><button class="quicklinks__toggle"><svg class="icon" title="Close Menu"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--close"></use></svg><span class="show-for-sr">Close Menu</span></button>
+                  <form class="search-bar" action="/search/">
+	<div class="search-bar__form">
+		<label class="show-for-sr" for="searchField">Search</label> 
+		<input name="q" class="" type="text" placeholder="Search This Site" id="searchField"/> <input type="submit" class="button" value="Search"/>
+	</div>
+</form>
+							
+<div class="quicklinks__nav-wrapper">
+                     <nav class="main-nav" role="navigation" aria-label="Quick Link Main Navigation"><button class="menu-toggle quicklinks__toggle button--accent button--large"><svg class="icon" title="Open Menu"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg><span class="show-for-sr">Close Menu</span></button><div class="main-nav__links"><a href="/academics/index.php">ACADEMICS</a><a href="/admissions/index.php">ADMISSIONS</a><a href="/student_life/index.php">STUDENT LIFE</a><a href="https://goshockers.com" target="_blank">ATHLETICS</a><a href="/about/index.php">ABOUT</a><a href="https://my.wsu-info.org/apply-get-started">APPLY NOW</a></div>
+                     </nav>
+                     <div class="quicklinks__list toplinks__list">
+                        <ul>
+                           <li><a href="/administration/president/ChiefStaff.php">Leadership</a></li>
+                           <li><a href="/about/innovation/index.php">Innovation at WSU</a></li>
+                           <li><a href="/research/index.php">Research</a></li>
+                           <li><a href="/directories/index.php">Directories</a></li>
+                           <li><a href="https://give.wichita.edu/campaigns/64591/donations/" target="_blank" rel="noopener">Give to WSU</a></li>
+                           <li><a href="https://mywsu.wichita.edu/">myWSU</a></li>
+                           <li><a href="https://wichita.edu/onestop">OneStop</a></li>
+                        </ul>
+                     </div>
+                     <div class="quicklinks__list">
+                        <ul>
+                           <li><a href="/services/registrar/calendars/index.php" target="_self">Academic Calendar</a></li>
+                           <li><a href="https://my.wsu-info.org/apply-get-started" target="_self">Apply Now!</a></li>
+                           <li><a href="/directories/directory-a-z.php" target="_self">A-Z Directory</a></li>
+                           <li><a href="https://blackboard.wichita.edu/" target="_blank" rel="noopener">Blackboard</a></li>
+                           <li><a href="/calendar/index.php" target="_self">Campus Events</a></li>
+                           <li><a href="https://jobs.wichita.edu" target="_self">Careers and Employment</a></li>
+                           <li><a href="/about/office_hours/index.php" target="_self">Office Hours</a></li>
+                           <li><a href="/about/policy/index.php" target="_self">Policies and Procedures</a></li>
+                           <li><a href="/services/registrar/schedule_of_courses.php" target="_self">Schedule of Courses</a></li>
+                           <li><a href="https://wichita.campuslabs.com/engage/events" target="_self">ShockerSync - Student Events</a></li>
+                           <li><a href="https://shockerstore.com" target="_blank" rel="noopener">Shocker Store</a></li>
+                           <li><a href="https://portal.office.com" target="_blank" rel="noopener">Student Webmail</a></li>
+                           <li><a href="/services/its/userservices/index.php" target="_self">Technology HelpDesk</a></li>
+                           <li><a href="/admissions/undergraduate/transfertowsu/index.php" target="_self">Transfer to WSU</a></li>
+                           <li><a href="/services/libraries/index.php" target="_blank" rel="noopener">University Libraries</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </nav>
+         </div><button class="utility-button search-toggle"><svg class="icon" title="Open Search"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--search"></use></svg>Search</button></nav>
+   </div>
+   <div class="global-header__main">
+      <div class="global-header__logo"><a href="/" class="logo"><img src="/_resources/images/logo.svg" alt="Wichita State University Logo"></a><img src="/_resources/images/logo-blacktype.svg" alt="Wichita State University Logo" class="print_logo"></div>
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation"><button class="menu-toggle quicklinks__toggle button--accent button--large"><svg class="icon" title="Open Menu"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg><span class="show-for-sr">Close Menu</span></button><div class="main-nav__links"><a href="/academics/index.php">ACADEMICS</a><a href="/admissions/index.php">ADMISSIONS</a><a href="/student_life/index.php">STUDENT LIFE</a><a href="https://goshockers.com" target="_blank">ATHLETICS</a><a href="/about/index.php">ABOUT</a><a href="https://my.wsu-info.org/apply-get-started">APPLY NOW</a></div>
+      </nav>
+   </div>
+</header><!-- OU Search Ignore End Here -->
+<main class="main main--slab">
+<header class="page-header">
+	<div class="page-header__bar">
+		<div class="page-header__page-title">
+			<h1 class="headline-group"><span class="head">Details: Computer Science, Master&#039;s</span></h1>
+		</div>
+		<div class="section-nav">
+			<div class="section-nav__toggle">
+				<div class="section-nav__toggle-wrapper">
+					<button class="toggleSectionNav primary-toggle">Section Menu <svg class="icon" role="img"><title>Open Section Links</title><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--menu"></use></svg></button>
+				</div>
+			</div>
+			<nav>
+				<ul>
+<li><a href="/academics/majors/index.php">All Programs</a></li>
+<li><a href="/academics/majors/index_by_college.php">Programs By College</a></li>
+<li><a href="/academics/majors/majors.php">Undergrad Majors &amp; Minors</a></li>
+<li><a href="/academics/majors/graduate.php">Graduate Degrees</a></li>
+<li><a href="/academics/majors/online.php">Online</a></li>
+<li><a href="/academics/majors/certificates.php">Certificates</a></li>
+<li><a href="https://badges.wichita.edu/badge/">Badges</a></li>
+<li><a href="/academics/majors/degree_maps/maps.php">Degree Maps</a></li>
+<li><a href="/academics/majors/index.php?college=College%20of%20Engineering">Degrees from College of Engineering</a></li>
+<li><a href="/academics/majors/index.php?department=School%20of%20Computing">Degrees from School of Computing</a></li>
+				</ul>
+			</nav>
+		</div>
+	</div>
+</header>
+
+<section class="section-wrap section-wrap--shade-light">
+	<div class="program-card">
+		<div class="program-card__body">
+			<h2 class="headline-group">
+				<span class="superhead">Master&#039;s</span>
+				<span class="head">Computer Science</span>
+			</h2>
+			<div class="link-collection"><ul>
+				<li><a href="/academics/engineering/index.php">College of Engineering</a></li>
+				<li><a href="/academics/engineering/SoC/index.php">School of Computing</a></li>
+			</ul></div>
+			<div class="program-card__detail"><p>A Master of Science (MS) in computer science from Wichita State will prepare you for a high-paying, high-demand career — as well as for success in a future doctorate program. You'll have access to some of the best research facilities in the country and the chance to work and research with faculty and industry professionals on campus and throughout Kansas' largest city.</p></div>
+			<dl class="majors-facts">
+				<div><dt>Degree</dt><dd>MS</dd></div>
+				<div><dt>Credit Hours</dt><dd>30</dd></div>
+			</dl>
+			<div class="program-card__cta">
+				<h3 class="heading4">Learn how computer science is the right fit for you.</h3>
+				<div class="button-collection landing-panel__buttons button-collection--accent-first">
+					<a href="https://slate.wichita.edu/register/graduateschool" role="button" class="button">Request Info <svg class="icon button__trailing-icon" aria-hidden="true"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--arrow-right"></use></svg></a>
+					<a href="https://my.wsu-info.org/apply-get-started" role="button" class="button">Start Your Application <svg class="icon button__trailing-icon" aria-hidden="true"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--arrow-right"></use></svg></a>
+				</div>
+			</div>
+		</div>
+		<div class="program-card__image">
+			<div class="captioned-media captioned-media--right"><figure>
+				<div class="figure-wrapper">
+					<img src="/academics/majors/_images/soc-computer-science-ms_800x600.jpg" alt="Graduate students work on laptops at a long classroom table, two of them talking over one screen.">
+				</div>
+			</figure></div>
+		</div>
+	</div>
+</section>
+
+<section class="teaser-collection section-wrap collection--two-columns"><div class="collection__items">
+	<div class="teaser collection__item majors-section" data-section="1337" data-shared="1"><div class="teaser__body"><div class="teaser__headline"><h3 class="headline-group"><span class="head">Making your graduate education affordable</span></h3></div><div class="teaser__editorial"><p>In addition to scholarships and financial aid, more than 30 percent of full-time graduate students hold assistantships or departmental fellowships amounting to more than $4 million each year.</p></div><div><div class="teaser__links"><a class="link--rich" href="/academics/graduate_school/financial-aid-scholarships.php"><span>Financial Aid and Funding Opportunities</span></a><a class="link--rich" href="/administration/financial_aid/coa_grad.php"><span>Cost of Attendance</span></a></div></div></div></div>
+	<div class="teaser collection__item majors-section" data-section="1339"><div class="teaser__body"><div class="teaser__headline"><h3 class="headline-group"><span class="head">Admission to the program</span></h3></div><div class="teaser__editorial"><p>The program is open to bachelor's degree holders in computer science, computer engineering or a related area.</p>
+<p>For consideration, you must have a minimum 3.00 GPA (or equivalent score from another country) in your bachelor's degree.</p>
+<p>For additional admission details, click on the link below.</p></div><div><div class="teaser__links"><a class="link--rich" href="http://catalog.wichita.edu/graduate/engineering/school-computing/ms-computer-science/#admissiontext"><span>Admission requirements</span></a></div></div></div></div></div></section>
+<section class="section-wrap section-wrap--dots majors-section" data-section="1341">
+	<header class="section-header section-header--no-border"><h2>Inside the Program</h2></header>
+	<div class="teaser teaser--columned-intro">
+		<div class="teaser__image"><a name="insidetheprogram"><img src="/academics/majors/_images/Engineering_Mgt_ITP.jpg" alt="Computer science major Zane Storlie developed a curriculum teaching Scratch, an entry-level coding program, to elementary school students."></a></div>
+		<div class="teaser__body">
+			<div class="teaser__headline"><h3 class="headline-group"><span class="head">Students teach entry-level coding to next generation</span></h3></div>
+			<div class="teaser__editorial"><p>Computer science major Zane Storlie developed a three-unit curriculum teaching Scratch, an entry-level coding program, to elementary school students.</p>
+<p>Zane taught Scratch to fellow students, and together they're doing their part to fill the coder pipeline in the Wichita area.</p></div>
+		</div>
+	</div>
+</section>
+<section class="teaser-collection section-wrap collection--two-columns section-wrap--nipple-down"><div class="collection__items">
+	<div class="teaser collection__item majors-section" data-section="1343"><div class="teaser__body"><div class="teaser__headline"><h3 class="headline-group"><span class="head">Curriculum</span></h3></div><div class="teaser__editorial"><p>The program combines study of the traditional areas of computer science and modern research trends. Courses are taught by nationally and internationally recognized faculty who are active researchers in the fields they teach.</p>
+<p>The program consists of at least 30 credit hours and offers three graduating options: thesis, project or coursework.</p></div><div><div class="teaser__links"><a class="link--rich" href="http://catalog.wichita.edu/graduate/engineering/school-computing/ms-computer-science/#requirementstext"><span>View the curriculum</span></a></div></div></div></div>
+	<div class="teaser collection__item majors-section" data-section="1345"><div class="teaser__body"><div class="teaser__headline"><h3 class="headline-group"><span class="head">Careers</span></h3></div><div class="teaser__editorial"><p>Whether you’re pursuing a promotion or preparing for a Ph.D., WSU’s vast industry connections, research opportunities and unmatched facilities create an environment for our engineering students to gain the expertise that leads to dream careers.</p></div><div><div class="teaser__links"><a class="link--rich" href="https://www.bls.gov/ooh/computer-and-information-technology/home.htm"><span>Learn more about careers in this field</span></a></div></div></div></div></div></section>
+
+<section class="teaser-collection section-wrap section-wrap--shade-dark section-wrap--image-background-texturize collection--two-columns collection--two-columns-early-break">
+	<header class="section-header section-header--centered section-header--no-border collection__header"><h2>Similar Programs</h2></header>
+	<div class="collection__items">
+		<a href="/academics/majors/computing_ms_186.php" class="teaser collection__item teaser--card-wide teaser--card">
+			<div class="teaser__image"><img src="/academics/majors/_images/soc-computing-ms_800x600.jpg" alt="" width="1000" height="1000"></div>
+			<div class="teaser__body"><div class="teaser__headline"><div class="headline-group"><span class="head">Computing (Master&#039;s)</span></div></div></div>
+		</a>
+		<a href="/academics/majors/electrical_and_computer_engineering_ms_128.php" class="teaser collection__item teaser--card-wide teaser--card">
+			<div class="teaser__image"><img src="/academics/majors/_images/Electrical_eng.jpg" alt="" width="1000" height="1000"></div>
+			<div class="teaser__body"><div class="teaser__headline"><div class="headline-group"><span class="head">Electrical and Computer Engineering (Master&#039;s)</span></div></div></div>
+		</a>
+		<a href="/academics/majors/information_assurance_and_cybersecurity_certificate_graduate_237.php" class="teaser collection__item teaser--card-wide teaser--card">
+			<div class="teaser__image"><img src="/academics/majors/_images/Technology_data-1521214890.jpg" alt="" width="1000" height="1000"></div>
+			<div class="teaser__body"><div class="teaser__headline"><div class="headline-group"><span class="head">Information Assurance and Cybersecurity (Graduate Certificate)</span></div></div></div>
+		</a>
+		<a href="/academics/majors/electrical_engineering_and_computer_science_phd_129.php" class="teaser collection__item teaser--card-wide teaser--card">
+			<div class="teaser__image"><img src="/academics/majors/_images/phd_electrical-1521210262.jpg" alt="" width="1000" height="1000"></div>
+			<div class="teaser__body"><div class="teaser__headline"><div class="headline-group"><span class="head">Electrical Engineering and Computer Science (Doctorate)</span></div></div></div>
+		</a>
+	</div>
+	<div class="section-wrap__image"><img src="/academics/majors/_images/computer_networking.jpg" alt="" width="1000" height="1000"></div>
+</section>
+</main>
+<!-- OU Search Ignore Start Here -->
+<footer class="main-footer">
+   <section class="footer-top">
+      <div class="footer-top--logo-address"><a href="https://www.wichita.edu" class="logo"><img src="/_resources/images/logo-secondary.svg" alt="WSU logo"></a><div class="vcard">
+            <div class="adr">
+               <div class="street-address">1845 Fairmount St.</div><span class="locality">Wichita</span>,
+               							<span class="region">Kansas</span>&nbsp; <span class="postal-code">67260</span><div class="country-name">USA</div>
+            </div>
+            <div class="tel">(316) 978-3456</div>
+         </div>
+      </div>
+      <div class="footer-top--links">
+         <div class="button-collection"><a href="https://www.wichita.edu/about/rfi_splitter_lp.php" role="button" class="button">Request Info</a><a href="/admissions/visit_campus.php" role="button" class="button">Visit</a><a href="https://my.wsu-info.org/apply-get-started" role="button" class="button">Apply</a></div>
+         <div class="link-collection"><a href="mailto:operator@wichita.edu?subject=Contact%20Wichita%20State" class=" link--has-icon"><svg class="icon icon-leading"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--z-mashup"></use></svg><span>Contact Us</span></a><a href="https://www.youvisit.com/tour/wichita/wichitastate" class=" link--has-icon"><svg class="icon icon-leading"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--map-pin"></use></svg><span>Virtual Tour</span></a><a href="https://www.wichita.edu/map" class="link--has-icon"><svg class="icon icon-leading"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#design--map"></use></svg><span>Interactive Map and Directions</span></a></div>
+         <div class="footer-top--social-giving footer-top--giving"><a href="https://foundation.wichita.edu/" class="shock-the-world"><img src="/_resources/images/WSUFAE_Horizontal_White_109U.svg" alt="WSU Foundation and Alumni Engagement logo"></a><a href="https://shockerstore.com/store1/home" class="shocker-store"><img src="/_resources/images/sprites/shocker-store.svg" alt="Shocker Store Logo"></a><a href="/about/designations/age-friendly-university.php" class="shocker-store"><img src="/_resources/images/sprites/afu_logo-trimmed.svg" alt="Age Friendly University logo"></a></div>
+         <div class="footer-top--social-giving footer-top--social">
+            <div class="social-media"><a href="https://www.facebook.com/wichita.state/" class="social__link"><svg class="icon" title="Facebook"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--facebook"></use></svg><span class="show-for-sr">Facebook</span></a><a href="https://twitter.com/wichitastate/" class="social__link"><svg class="icon" title="X | Twitter"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--twitterx"></use></svg><span class="show-for-sr">X | Twitter</span></a><a href="https://www.instagram.com/wichitastateu/" class="social__link"><svg class="icon" title="Instagram"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--instagram"></use></svg><span class="show-for-sr">Instagram</span></a><a href="https://www.youtube.com/channel/UCzLkoHQTEMpWnCnG2Vvphuw/videos" class="social__link"><svg class="icon" title="YouTube"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--youtube"></use></svg><span class="show-for-sr">YouTube</span></a><a href="https://www.linkedin.com/school/wichita-state-university" class="social__link"><svg class="icon" title="Linkedin"><use xlink:href="/_resources/images/sprites/svg-sprite-custom-symbol.svg#social--linkedin"></use></svg><span class="show-for-sr">Linkedin</span></a></div>
+         </div>
+      </div>
+      <div class="footer-top--quote">
+         <div class="pullquote">
+            <div class="pullquote__quote"><span>(WSU) is unique in how many excellent opportunities students have to get relevant
+                  experience on their resume while in college.</span></div><cite class="pullquote__attribution"><span class="pullquote__first-line">Sarah Varner , </span><span class="pullquote__second-line">aerospace engineering major</span></cite></div>
+         <div class="link-collection"><a href="https://foundation.wichita.edu/alumni/">Alumni &amp; Friends</a><a href="https://give.wichita.edu/campaigns/64591/donations/new">Give to WSU</a></div>
+      </div>
+   </section>
+   <section class="footer-bottom">
+      <div class="legal-bucket">
+         <div class="link-collection">
+            <ul>
+               <li><a href="/directories/directory-a-z.php">A-Z&nbsp;Index</a></li>
+               <li><a href="https://jobs.wichita.edu">Careers and Employment</a></li>
+               <li><a href="/about/free_expression/index.php">Freedom&nbsp;of&nbsp;Expression</a></li>
+               <li><a href="/about/policy/index.php">Policies&nbsp;and&nbsp;Procedures</a></li>
+               <li><a href="/about/privacy.php">Privacy&nbsp;Policy</a></li>
+               <li><a href="/about/policy/ch_03/ch3_02.php">Notice&nbsp;of&nbsp;Nondiscrimination</a></li>
+               <li><a href="/administration/ctac/title-ix.php">Title&nbsp;IX</a></li>
+               <li><a href="/services/emergency/index.php">Campus&nbsp;Safety</a></li>
+               <li><a href="/about/access/index.php">Accessibility</a></li>
+               <li><a href="/about/public_information/index.php">Public&nbsp;Information</a></li>
+               <li><a href="https://learn.wichita.edu/">Website&nbsp;Support</a></li>
+               <li><a href="/about/free_expression/kbor_foe_statement.php">KBOR Freedom of Expression Statement</a></li>
+               <li><a href="/academics/academic_affairs/hlc/index.php">HLC Accreditation</a></li>
+            </ul>
+         </div>
+         <p><span class="copyright"><span id="directedit">© </span>2026 Wichita State University</span></p>
+      </div>
+      <div class="degree-stats"><a href="https://ksdegreestats.org/" class=""><img src="/_resources/images/degree-stats-logo.svg" alt="footer-lbbgogo"></a></div>
+   </section>
+   <section class="footer-top footer-titleix">Wichita State University (“WSU”) does not discriminate on the basis of sex in its
+      education programs, activities, admissions and employment.</section>
+</footer>
+<script src="https://www.wichita.edu/_resources/js/svg4everybody.js" defer></script> 
+<script src="https://www.wichita.edu/_resources/js/main.js?v=202511111803" defer></script> 
+<script src="https://www.wichita.edu/_resources/js/direct-edit.js?v=20220920910" defer></script>
+<script src="https://www.wichita.edu/_resources/js/nav_inc.js" defer></script>
+<script src="https://www.wichita.edu/_resources/ldp/galleries/slick/slick.min.js" defer></script>
+<script src="https://www.wichita.edu/_resources/ldp/galleries/slick/slick-start.js" defer></script>
+<script>
+$(function () {
+    var $accordionTarget = $(window.location.hash);
+    if ($accordionTarget.length) {
+		$accordionTarget.parents('.accordion-item').addClass('is-active');
+    }
+});
+</script>
+<!-- AddToAny and EAB's Mautic tracker are in analytics.inc (2026-10-22): it is included on published pages only,
+     never in the editor or preview, where EAB's my.wsu-info.org hung and held the page's load event, leaving every
+     region button dead. -->
+<!-- Third-party scripts, on published pages only (common.xsl includes this file when $ou:action = 'pub'; moved here
+     from footcode.inc 2026-10-22: in the editor a hanging tracker held the page's load event, which MC waits for to
+     make the region buttons). $exclude is the HIPAA switch set by trackers.php in headcode.inc. -->
+<script async src="https://static.addtoany.com/menu/page.js"></script>
+<script>
+/* EAB's Mautic loader, its script added only after the page has loaded (2026-10-22): while my.wsu-info.org hung, an
+   async script still pending held the load event that www's own scripts wait for (DirectEdit, Foundation, slick).
+   mt() queues the pageview at once; mtc.js sends it when it arrives. */
+(function(w,d,t,u,n){w['MauticTrackingObject']=n;
+w[n]=w[n]||function(){(w[n].q=w[n].q||[]).push(arguments)};
+function go(){var a=d.createElement(t),m=d.getElementsByTagName(t)[0];a.async=1;a.src=u;m.parentNode.insertBefore(a,m);}
+if(d.readyState==='complete'){go();}else{w.addEventListener('load',go);}
+})(window,document,'script','https://my.wsu-info.org/mtc.js','mt');
+mt('send', 'pageview');
+</script>
+<!-- End EAB Code -->
+<!-- OU Search Ignore End Here -->
+</body>
+</html>
