@@ -11,4 +11,5 @@ matplotlib==3.11.2
 scikit-learn==1.9.1
 ipykernel==7.4.0
 jinja2==3.1.6
-playwright==1.65.2  # optional: automatic UI screenshot (uses installed Chrome)
+playwright==1.65.2
+ipywidgets==8.1.9
