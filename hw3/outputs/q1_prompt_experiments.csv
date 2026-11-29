@@ -44,7 +44,7 @@ Explain the following concept to a first-year graduate student in data science w
 Question: What is overfitting in machine learning, and how can it be detected and reduced?
 ","Overfitting occurs when a model learns the noise in the training data instead of the underlying pattern. This results in poor generalization to new, unseen data. Overfitting can be detected using techniques like cross-validation, where the model is evaluated on multiple subsets of the data. It can also be reduced by increasing the complexity of the model, adding regularization, or reducing the size of the training set.
 
-Example: A model that predicts stock prices perfectly on the training data but performs poorly on real-world data is overfitting. To reduce overfitting, you could add more features, use a simpler model, or increase the amount of data available for training.",398,134,8.3,False
+Example: A model that predicts stock prices perfectly on the training data but performs poorly on real-world data is overfitting. To reduce overfitting, you could add more features, use a simpler model, or increase the amount of data available for training.",398,134,8.2,False
 Q1 Overfitting,"What is overfitting in machine learning, and how can it be detected and reduced?",Structured/role,"[SYSTEM]
 You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
 
@@ -79,7 +79,7 @@ Question: What are embeddings, and why are they useful for representing text?
 Text data can be represented as a sequence of words, where each word is associated with a unique index. However, this approach can be inefficient because it requires storing and indexing a large number of words, which can be computationally expensive and memory-intensive.
 Embeddings address this issue by mapping each word to a high-dimensional vector space, where similar words are mapped to nearby points in the vector space. This allows for more efficient representation and processing of text data.
 For example, consider the words ""cat"" and ""dog"". If we use an embedding model, these two words may be mapped to vectors that are close to each other in the vector space. This means that if we want to find all the words that are similar to ""cat"", we can simply look at the neighboring points in the vector space and retrieve the corresponding words.
-Embeddings are useful for representing text because they allow for more efficient processing and analysis of text data. They can also capture semantic relationships between words, which can be important for tasks such as sentiment analysis, topic modeling, and language translation. Additionally, embeddings can be easily integrated into existing machine learning models, making them a popular choice for many natural language processing tasks.",58,272,15.3,False
+Embeddings are useful for representing text because they allow for more efficient processing and analysis of text data. They can also capture semantic relationships between words, which can be important for tasks such as sentiment analysis, topic modeling, and language translation. Additionally, embeddings can be easily integrated into existing machine learning models, making them a popular choice for many natural language processing tasks.",58,272,15.4,False
 Q2 Embeddings,"What are embeddings, and why are they useful for representing text?",Few-shot,"[SYSTEM]
 You are a helpful assistant.
 
@@ -138,7 +138,7 @@ Keep the whole answer under 200 words. If you are unsure of a fact, say so inste
 
 **Common pitfall:** One common pitfall is overfitting, where the model learns too much from the training data and performs poorly on unseen data. To avoid this, it's important to use techniques like regularization, cross-validation, and ensure that the embeddings are learned from a diverse and representative corpus.
 
-**Key takeaway:** Embeddings are crucial for capturing the semantic meaning of words and phrases in text data, enabling more accurate and meaningful representations for tasks such as sentiment analysis, topic modeling, and information retrieval.",169,299,17.1,False
+**Key takeaway:** Embeddings are crucial for capturing the semantic meaning of words and phrases in text data, enabling more accurate and meaningful representations for tasks such as sentiment analysis, topic modeling, and information retrieval.",169,299,17.2,False
 Q3 Transformers,How does the self-attention mechanism in a transformer work?,Zero-shot,"[SYSTEM]
 You are a helpful assistant.
 
@@ -185,7 +185,7 @@ Question: How does the self-attention mechanism in a transformer work?
 
 In essence, the self-attention mechanism takes the current token and compares it to all other tokens in the sequence. It calculates a score for each token based on how similar they are to the current token, and then sums up these scores to get a final score for the current token. This final score is then used to weight the input tokens and generate the output prediction.
 
-The self-attention mechanism allows the transformer to capture long-range dependencies between tokens in the input sequence, which is important for tasks like language modeling and translation where the meaning of a word can depend on its context.",392,168,10.2,False
+The self-attention mechanism allows the transformer to capture long-range dependencies between tokens in the input sequence, which is important for tasks like language modeling and translation where the meaning of a word can depend on its context.",392,168,10.1,False
 Q3 Transformers,How does the self-attention mechanism in a transformer work?,Structured/role,"[SYSTEM]
 You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
 
@@ -217,7 +217,7 @@ Consider a simple transformer model where we have two tokens, ""hello"" and ""wo
 The result is a probability distribution over the possible tokens, indicating how much each token should be weighted in the final output.
 
 ### Common pitfall
-A common pitfall is misunderstanding the role of the softmax function. While the softmax function normalizes the scores into probabilities, it does not necessarily mean that the highest scoring token will always be selected. Instead, the probabilities reflect the relative importance of each token in the context of the current token",168,350,20.0,True
+A common pitfall is misunderstanding the role of the softmax function. While the softmax function normalizes the scores into probabilities, it does not necessarily mean that the highest scoring token will always be selected. Instead, the probabilities reflect the relative importance of each token in the context of the current token",168,350,20.2,True
 Q4 Data leakage,"What is data leakage in a machine learning pipeline, and how can it be prevented?",Zero-shot,"[SYSTEM]
 You are a helpful assistant.
 
@@ -293,7 +293,7 @@ Keep the whole answer under 200 words. If you are unsure of a fact, say so inste
 
 **Common pitfall:** Not properly validating the model by ensuring that the test set is completely independent of the training set. This oversight allows the model to learn from the test set during training, leading to data leakage.
 
-**Key takeaway:** Always ensure that the test set is completely independent of the training set to prevent data leakage. This means that no part of the test set should be used for feature engineering or model selection until after the model has been trained on the full dataset.",173,320,18.5,False
+**Key takeaway:** Always ensure that the test set is completely independent of the training set to prevent data leakage. This means that no part of the test set should be used for feature engineering or model selection until after the model has been trained on the full dataset.",173,320,18.3,False
 Q5 Precision/recall,"In binary classification, what is the difference between precision and recall, and when would you prioritize each?",Zero-shot,"[SYSTEM]
 You are a helpful assistant.
 
@@ -304,7 +304,7 @@ Question: In binary classification, what is the difference between precision and
 ","In binary classification, precision and recall are two important metrics used to evaluate the performance of a model. Precision measures the proportion of true positive predictions out of all positive predictions made by the model. Recall, on the other hand, measures the proportion of true positive predictions out of all actual positive cases.
 Precision is typically prioritized when there are very few false positives, as it helps to minimize the number of incorrect positive predictions. For example, if a model is predicting whether an email is spam or not, and we want to minimize the number of false positives (i.e., emails that are incorrectly classified as spam), then precision would be a more important metric to consider.
 Recall, on the other hand, is typically prioritized when there are many false negatives, as it helps to maximize the number of correct positive predictions. For example, if a model is predicting whether a patient has a disease or not, and we want to maximize the number of correct positive predictions (i.e., patients who actually have the disease), then recall would be a more important metric to consider.
-In general, it is often desirable to balance both precision and recall, and to choose the appropriate metric based on the specific requirements of the problem at hand.",65,246,13.9,False
+In general, it is often desirable to balance both precision and recall, and to choose the appropriate metric based on the specific requirements of the problem at hand.",65,246,14.0,False
 Q5 Precision/recall,"In binary classification, what is the difference between precision and recall, and when would you prioritize each?",Few-shot,"[SYSTEM]
 You are a helpful assistant.
 
@@ -347,7 +347,7 @@ When to prioritize precision vs. recall depends on the specific use case:
 - If the cost of false negatives is high (e.g., medical diagnosis), then you might want to prioritize recall.
 - If the cost of false positives is high (e.g., spam filtering), then you might want to prioritize precision.
 
-In general, it's often a good idea to balance precision and recall by adjusting the threshold at which predictions are made. For example, you could set a higher threshold for true positives to increase recall, while also setting a lower threshold for false positives to increase precision.",400,239,14.2,False
+In general, it's often a good idea to balance precision and recall by adjusting the threshold at which predictions are made. For example, you could set a higher threshold for true positives to increase recall, while also setting a lower threshold for false positives to increase precision.",400,239,14.3,False
 Q5 Precision/recall,"In binary classification, what is the difference between precision and recall, and when would you prioritize each?",Structured/role,"[SYSTEM]
 You are a patient, precise teaching assistant for CS 746 (Principles of Data Science). Your students are a first-year graduate student in data science who knows Python but is new to machine learning. You explain concepts accurately, use plain language, and never invent facts.
 
@@ -380,4 +380,4 @@ A common pitfall is focusing too much on one metric at the expense of the other.
 
 ### Key takeaway
 
-In binary classification, precision and recall are complementary metrics that should be balanced to optimize the model's performance. Prioritizing either metric alone can lead to suboptimal results, so it's essential to evaluate both and make decisions based on the specific requirements of the task.",176,291,18.4,False
+In binary classification, precision and recall are complementary metrics that should be balanced to optimize the model's performance. Prioritizing either metric alone can lead to suboptimal results, so it's essential to evaluate both and make decisions based on the specific requirements of the task.",176,291,17.3,False
